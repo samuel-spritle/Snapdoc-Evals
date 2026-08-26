@@ -1,0 +1,20 @@
+# Core harness: metrics, normalisation, manifest handling and reporting need
+# nothing beyond numpy (and ffmpeg on PATH for anything that is not wav/flac).
+numpy>=1.24
+
+# --- backends (install only what you plan to benchmark) ---------------------
+# transformers backend (Whisper, Distil-Whisper, Wav2Vec2, Voxtral, ...)
+# torch>=2.1
+# transformers>=4.44
+# accelerate>=0.30
+
+# CTranslate2 backend
+# faster-whisper>=1.0
+
+# hosted / OpenAI-compatible endpoints and audio-native chat models
+# openai>=1.40
+
+# --- optional -----------------------------------------------------------
+# soundfile>=0.12      # decode without shelling out to ffmpeg
+# datasets>=2.19       # scripts/prepare_dataset.py (pull public eval sets)
+# pytest>=7.0          # test suite

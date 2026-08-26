@@ -1,0 +1,17 @@
+{
+  "_comment": "Dependency-free smoke suite: exercises the whole pipeline with the dummy backends.",
+  "defaults": {
+    "normalizer": "english",
+    "group_by": ["duration_bucket"],
+    "bootstrap": 200,
+    "output_dir": "results/smoke"
+  },
+  "datasets": [{ "path": "librispeech_sample" }],
+  "models": [
+    { "name": "oracle", "spec": "dummy:oracle" },
+    { "name": "noisy-10pct", "spec": "dummy:noisy", "args": { "error_rate": 0.1, "seed": 1, "rtf": 0.02 } },
+    { "name": "noisy-30pct", "spec": "dummy:noisy", "args": { "error_rate": 0.3, "seed": 2, "rtf": 0.05 } },
+    { "name": "hallucinator", "spec": "dummy:hallucinate", "args": { "delay": 0.03 } },
+    { "name": "silent", "spec": "dummy:empty" }
+  ]
+}

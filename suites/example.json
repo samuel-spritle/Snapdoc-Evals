@@ -1,0 +1,79 @@
+{
+  "_comment": [
+    "A models x datasets matrix. Every model sees the same audio and the same",
+    "scoring rules, which is the only way the leaderboard means anything.",
+    "Run with: python run_eval.py suite suites/example.json"
+  ],
+  "defaults": {
+    "normalizer": "english",
+    "group_by": [
+      "duration_bucket",
+      "speaker_id"
+    ],
+    "concurrency": 1,
+    "warmup": true,
+    "max_retries": 2,
+    "bootstrap": 1000,
+    "output_dir": "results"
+  },
+  "datasets": [
+    {
+      "path": "librispeech_sample",
+      "name": "librispeech_sample"
+    }
+  ],
+  "models": [
+    {
+      "name": "oracle-upper-bound",
+      "spec": "dummy:oracle",
+      "_comment": "sanity anchor: must score 0% WER, proves the manifest is sane"
+    },
+    {
+      "name": "whisper-small.en",
+      "spec": "whisper-hf:openai/whisper-small.en",
+      "args": {
+        "dtype": "auto"
+      }
+    },
+    {
+      "name": "faster-whisper-large-v3-int8",
+      "spec": "faster-whisper:large-v3",
+      "args": {
+        "compute_type": "int8",
+        "beam_size": 5
+      }
+    },
+    {
+      "name": "nemotron-3.5-asr-streaming-0.6b",
+      "spec": "hf-inference:nvidia/nemotron-3.5-asr-streaming-0.6b",
+      "concurrency": 4,
+      "args": {
+        "provider": "fal-ai"
+      },
+      "_comment": "serverless via HF Inference Providers; needs HF_TOKEN or a cached huggingface-cli login"
+    },
+    {
+      "name": "gpt-4o-transcribe",
+      "spec": "openai-api:gpt-4o-transcribe",
+      "concurrency": 8
+    },
+    {
+      "name": "gpt-4o-audio (voice llm)",
+      "spec": "voice-llm:gpt-4o-audio-preview",
+      "concurrency": 8,
+      "args": {
+        "stream": true,
+        "temperature": 0
+      }
+    },
+    {
+      "name": "local-vllm-voice-llm",
+      "spec": "voice-llm:Qwen/Qwen2-Audio-7B-Instruct",
+      "concurrency": 4,
+      "args": {
+        "base_url": "http://localhost:8000/v1",
+        "api_key_env": "VLLM_API_KEY"
+      }
+    }
+  ]
+}
