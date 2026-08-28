@@ -48,6 +48,16 @@ def _voice_llm(**kwargs):
     return VoiceLLMModel(**kwargs)
 
 
+def _deepgram(**kwargs):
+    from .deepgram import DeepgramModel
+    return DeepgramModel(**kwargs)
+
+
+def _assemblyai(**kwargs):
+    from .assemblyai import AssemblyAIModel
+    return AssemblyAIModel(**kwargs)
+
+
 def _dummy(model_id: str | None = None, **kwargs):
     from .dummy import DummyModel
     if model_id:
@@ -71,6 +81,9 @@ REGISTRY: dict[str, Callable[..., ASRModel]] = {
     "inference": _hf_inference,
     "openai-api": _openai_api,
     "api": _openai_api,
+    "deepgram": _deepgram,
+    "assemblyai": _assemblyai,
+    "assembly-ai": _assemblyai,
     "voice-llm": _voice_llm,
     "dummy": _dummy,
     "precomputed": _precomputed,
