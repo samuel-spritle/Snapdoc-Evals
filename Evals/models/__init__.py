@@ -43,6 +43,11 @@ def _hf_inference(**kwargs):
     return HFInferenceModel(**kwargs)
 
 
+def _higgs(**kwargs):
+    from .higgs_audio import HiggsAudioModel
+    return HiggsAudioModel(**kwargs)
+
+
 def _voice_llm(**kwargs):
     from .voice_llm import VoiceLLMModel
     return VoiceLLMModel(**kwargs)
@@ -69,6 +74,8 @@ REGISTRY: dict[str, Callable[..., ASRModel]] = {
     "hf-inference": _hf_inference,
     "hf-api": _hf_inference,
     "inference": _hf_inference,
+    "higgs": _higgs,
+    "higgs-audio": _higgs,
     "openai-api": _openai_api,
     "api": _openai_api,
     "voice-llm": _voice_llm,

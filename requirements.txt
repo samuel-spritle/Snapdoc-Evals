@@ -18,3 +18,8 @@ numpy>=1.24
 # soundfile>=0.12      # decode without shelling out to ffmpeg
 # datasets>=2.19       # scripts/prepare_dataset.py (pull public eval sets)
 # pytest>=7.0          # test suite
+
+# Higgs Audio v3 STT backend (bosonai/higgs-audio-v3-stt)
+# transformers>=4.51   # the model's custom code; 4.56.x verified
+# scipy                # pulled in transitively by transformers' sklearn import
+# ~8GB free VRAM for bfloat16; the repo's bundled transcribe.py is used as-is

@@ -38,6 +38,9 @@ python run_eval.py run --dataset librispeech_sample \
 python run_eval.py run --dataset librispeech_sample \
     --model voice-llm:gpt-4o-audio-preview --concurrency 8
 
+# a local custom-architecture model (Higgs Audio v3 STT: Whisper encoder + Qwen decoder)
+python run_eval.py run --dataset librispeech_sample --model higgs:bosonai/higgs-audio-v3-stt
+
 # Hugging Face Inference Providers (fal-ai, together, replicate, hf-inference...)
 python run_eval.py run --dataset librispeech_sample \
     --model hf-inference:nvidia/nemotron-3.5-asr-streaming-0.6b \
@@ -264,8 +267,8 @@ Evals/            the harness package (imported as `Evals`)
   runner.py       execution, timing, retries, concurrency, run files
   scoring.py      the metric bundle: accuracy, speed, robustness, cost, breakdowns
   report.py       console tables, markdown, CSV, leaderboard
-  models/         backends: whisper-hf, faster-whisper, hf-inference,
-                  openai-api, voice-llm, precomputed (replay),
+  models/         backends: whisper-hf, faster-whisper, higgs-audio,
+                  hf-inference, openai-api, voice-llm, precomputed (replay),
                   dummy (calibrated fakes)
 run_eval.py            CLI: run | score | compare | suite | inspect
 scripts/               dataset builders

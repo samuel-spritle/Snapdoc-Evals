@@ -1,0 +1,246 @@
+{
+  "model": {
+    "name": "bosonai/higgs-audio-v3-stt",
+    "class": "HiggsAudioModel",
+    "model_id": "bosonai/higgs-audio-v3-stt",
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "enable_thinking": true,
+    "max_new_tokens": 1024,
+    "attn_implementation": "eager",
+    "revision": null,
+    "prompt": null
+  },
+  "dataset": {
+    "name": "librispeech_sample",
+    "manifest": "librispeech_sample/metadata.jsonl",
+    "n_samples": 12,
+    "audio_seconds": 97.75499999999998
+  },
+  "config": {
+    "concurrency": 1,
+    "warmup": true,
+    "max_retries": 1,
+    "request_delay": 0.0,
+    "normalizer": "english",
+    "cli": "run --dataset librispeech_sample --model higgs:bosonai/higgs-audio-v3-stt --group-by duration_bucket --tag higgs-v3-stt --quiet --no-color"
+  },
+  "environment": {
+    "hostname": "smartlegpu",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12",
+    "cpu_count": 12,
+    "torch": "2.7.1+cu126",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "gpu_count": 1
+  },
+  "wall_s": 15.050515013999984,
+  "warmup_s": 10.004102278000119,
+  "started_at": "2026-08-28T07:31:57+00:00",
+  "records": [
+    {
+      "id": "6930-75918-0000",
+      "duration": 3.505,
+      "reference": "CONCORD RETURNED TO ITS PLACE AMIDST THE TENTS",
+      "hypothesis": "concord returned to its place amidst the tents",
+      "latency_s": 0.9710072580000997,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [],
+      "extra": {
+        "compute_s": 0.9701627919998828
+      }
+    },
+    {
+      "id": "6930-75918-0001",
+      "duration": 14.225,
+      "reference": "THE ENGLISH FORWARDED TO THE FRENCH BASKETS OF FLOWERS OF WHICH THEY HAD MADE A PLENTIFUL PROVISION TO GREET THE ARRIVAL OF THE YOUNG PRINCESS THE FRENCH IN RETURN INVITED THE ENGLISH TO A SUPPER WHICH WAS TO BE GIVEN THE NEXT DAY",
+      "hypothesis": "the english forwarded to the french baskets of flowers of which they had made a plentiful provision to greet the arrival of the young princess the french in return invited the english to a supper which was to be given the next day",
+      "latency_s": 1.6258789290000095,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [],
+      "extra": {
+        "compute_s": 1.6228892080000605
+      }
+    },
+    {
+      "id": "6930-75918-0002",
+      "duration": 5.025,
+      "reference": "CONGRATULATIONS WERE POURED IN UPON THE PRINCESS EVERYWHERE DURING HER JOURNEY",
+      "hypothesis": "congratulations were poured in upon the princess everywhere during her journey",
+      "latency_s": 1.076018311000098,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [],
+      "extra": {
+        "compute_s": 1.0748245120000774
+      }
+    },
+    {
+      "id": "6930-75918-0003",
+      "duration": 23.315,
+      "reference": "FROM THE RESPECT PAID HER ON ALL SIDES SHE SEEMED LIKE A QUEEN AND FROM THE ADORATION WITH WHICH SHE WAS TREATED BY TWO OR THREE SHE APPEARED AN OBJECT OF WORSHIP THE QUEEN MOTHER GAVE THE FRENCH THE MOST AFFECTIONATE RECEPTION FRANCE WAS HER NATIVE COUNTRY AND SHE HAD SUFFERED TOO MUCH UNHAPPINESS IN ENGLAND FOR ENGLAND TO HAVE MADE HER FORGET FRANCE",
+      "hypothesis": "from the respect paid her on all sides she seemed like a queen and from the adoration with which she was treated by two or three she appeared an object of worship the queen mother gave the french the most affectionate reception france was her native country and she had suffered too much unhappiness in england for england to have made her forget france",
+      "latency_s": 2.123399665000079,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [],
+      "extra": {
+        "compute_s": 2.119073415999992
+      }
+    },
+    {
+      "id": "6930-75918-0004",
+      "duration": 11.065,
+      "reference": "SHE TAUGHT HER DAUGHTER THEN BY HER OWN AFFECTION FOR IT THAT LOVE FOR A COUNTRY WHERE THEY HAD BOTH BEEN HOSPITABLY RECEIVED AND WHERE A BRILLIANT FUTURE OPENED BEFORE THEM",
+      "hypothesis": "she taught her daughter then by her own affection for it that love for a country where they had both been hospitably received and where a brilliant future opened for them",
+      "latency_s": 1.415239953000082,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [],
+      "extra": {
+        "compute_s": 1.412665054999934
+      }
+    },
+    {
+      "id": "6930-75918-0005",
+      "duration": 13.16,
+      "reference": "THE COUNT HAD THROWN HIMSELF BACK ON HIS SEAT LEANING HIS SHOULDERS AGAINST THE PARTITION OF THE TENT AND REMAINED THUS HIS FACE BURIED IN HIS HANDS WITH HEAVING CHEST AND RESTLESS LIMBS",
+      "hypothesis": "the count had thrown himself back on his seat leaning his shoulders against the partition of the tent and remained thus his face buried in his hands with heaving chest and restless limbs",
+      "latency_s": 1.4511424049999277,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [],
+      "extra": {
+        "compute_s": 1.448872061999964
+      }
+    },
+    {
+      "id": "6930-75918-0006",
+      "duration": 5.85,
+      "reference": "THIS HAS INDEED BEEN A HARASSING DAY CONTINUED THE YOUNG MAN HIS EYES FIXED UPON HIS FRIEND",
+      "hypothesis": "this has indeed been a harassing day continued the young man his eyes fixed upon his friend",
+      "latency_s": 1.1347854979999283,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [],
+      "extra": {
+        "compute_s": 1.1330042880001656
+      }
+    },
+    {
+      "id": "6930-75918-0007",
+      "duration": 3.315,
+      "reference": "YOU WILL BE FRANK WITH ME I ALWAYS AM",
+      "hypothesis": "you will be frank with me i always am",
+      "latency_s": 0.9748296350001056,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [],
+      "extra": {
+        "compute_s": 0.9733872479998809
+      }
+    },
+    {
+      "id": "6930-75918-0008",
+      "duration": 4.785,
+      "reference": "CAN YOU IMAGINE WHY BUCKINGHAM HAS BEEN SO VIOLENT I SUSPECT",
+      "hypothesis": "can you imagine why buckingham has been so violent i suspect",
+      "latency_s": 1.0570124470000337,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [],
+      "extra": {
+        "compute_s": 1.0559371549998104
+      }
+    },
+    {
+      "id": "6930-75918-0009",
+      "duration": 7.28,
+      "reference": "IT IS YOU WHO ARE MISTAKEN RAOUL I HAVE READ HIS DISTRESS IN HIS EYES IN HIS EVERY GESTURE AND ACTION THE WHOLE DAY",
+      "hypothesis": "it is you who are mistaken raoul i have read his distress in his eyes in his every gesture and action the whole day",
+      "latency_s": 1.2736003889999665,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [],
+      "extra": {
+        "compute_s": 1.2715725810001004
+      }
+    },
+    {
+      "id": "6930-75918-0010",
+      "duration": 3.035,
+      "reference": "I CAN PERCEIVE LOVE CLEARLY ENOUGH",
+      "hypothesis": "i can perceive love clearly enough",
+      "latency_s": 0.9285398229999373,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [],
+      "extra": {
+        "compute_s": 0.9278486440000506
+      }
+    },
+    {
+      "id": "6930-75918-0011",
+      "duration": 3.195,
+      "reference": "I AM CONVINCED OF WHAT I SAY SAID THE COUNT",
+      "hypothesis": "i am convinced of what i say said the count",
+      "latency_s": 1.0189543320000212,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [],
+      "extra": {
+        "compute_s": 1.0175154949999978
+      }
+    }
+  ]
+}
