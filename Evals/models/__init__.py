@@ -38,6 +38,11 @@ def _openai_api(**kwargs):
     return OpenAIAPIModel(**kwargs)
 
 
+def _nemotron(**kwargs):
+    from .nemotron_asr import NemotronASRModel
+    return NemotronASRModel(**kwargs)
+
+
 def _hf_inference(**kwargs):
     from .hf_inference import HFInferenceModel
     return HFInferenceModel(**kwargs)
@@ -66,6 +71,8 @@ REGISTRY: dict[str, Callable[..., ASRModel]] = {
     "whisper-hf": _whisper_hf,
     "hf": _whisper_hf,
     "faster-whisper": _faster_whisper,
+    "nemotron": _nemotron,
+    "nemotron-asr": _nemotron,
     "hf-inference": _hf_inference,
     "hf-api": _hf_inference,
     "inference": _hf_inference,
