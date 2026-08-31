@@ -9,10 +9,96 @@ its sample size, confidence interval and failure rate is not a measurement.
 
 | date | model | dataset | n | WER | avg WER | CER | RTFx/stream | p90 latency | failures |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-08-31 | openai/whisper-large-v3 (local, RTX 4060 Ti) | eka_medical_complex | 100 | 9.28% | 10.99% | 5.10% | 10.9x | 1.92s | 0.0% |
 | 2026-08-28 | openai/whisper-large-v3 (local, RTX 4060 Ti) | librispeech_sample | 12 | 0.37% | 0.27% | 0.21% | 9.1x | 1.40s | 0.0% |
 | 2026-08-26 | nvidia/nemotron-3.5-asr-streaming-0.6b @ fal-ai | librispeech_sample | 12 | 1.50% | 1.00% | 0.62% | 6.9x | 1.49s | 0.0% |
 
 ---
+
+## 2026-08-31 · openai/whisper-large-v3 on eka_medical_complex
+
+First run on the hard medical subset (100 utterances, 25.9 min; see
+`eka_medical_complex/README.md`). Local fp16 on an RTX 4060 Ti, sequential,
+`language=en`. Artifacts: `results/whisper-large-v3__eka-medical.*`.
+
+### Accuracy
+
+| metric | value |
+| --- | --- |
+| WER (corpus) | **9.28%**  (95% CI 6.98% – 12.39%) |
+| avg WER (per utterance) | 10.99%  (median 6.90%, p90 25.00%) |
+| CER | 5.10% |
+| **keyword recall** | **84.8%**  (132 of 870 medical terms lost) |
+| substitutions / deletions / insertions | 4.32% / 3.94% / 1.02% |
+| sentence error rate | 87.00%  (13/100 clean) |
+
+For context, the same model scores 0.37% WER on `librispeech_sample`. This
+dataset is 25x harder for it, which is the point of building it.
+
+### Read keyword recall, not WER
+
+**One medical term in seven is lost.** Most-missed: `cough` (4x), `Dolo 650`
+(3x), `Mianserin` (3x), `glimepiride`, `Panto DSR 40`, `Pantoprazole`,
+`gelusil`, `Zecuf cough syrup`, `TB`. Those are drug names and dosages — the
+part of a medical transcript that carries clinical risk. A 9% WER reads fine
+until you notice which 9%.
+
+### Isolated drug names are 4x harder than sentences
+
+| context | n | WER |
+| --- | --- | --- |
+| narration_sentence (dense drug/dosage) | 45 | 6.62% |
+| conversation (spontaneous, disfluent) | 40 | 10.40% |
+| narration_entity (bare brand name) | 15 | 27.74% |
+
+Spontaneous conversation is *not* the hard case here — a bare brand name with
+no surrounding context is. Whisper leans on language-model context, and a
+3-second "Vertin OD 48mg" gives it none: it produced `working od 48 mg`.
+Others: `peptard d` → `peptide d`, `hhamclav ds` → `clou ts`, `ab phylline` →
+`a b file in`, `Dolo` → `dolu`, `Mianserin` → `meanserin`.
+
+This matters for product design: a scribe that hears drug names in full
+sentences will do far better than one fed clipped utterances.
+
+### Speed
+
+RTFx 10.9x single stream; latency mean 1.42s, p50 1.51s, p90 1.92s, p99 2.56s.
+No failures, no runaway or looping; 3% truncation, and deletions are 42.5% of
+all errors — it drops content rather than inventing it.
+
+### Scoring fix this run forced
+
+The first scoring pass reported **11.95% WER, and 80.39% on
+`narration_entity`**. That was wrong, and the harness's fault: references
+write `400mg` as one token while Whisper emits `400 mg`, which scored as a
+substitution *plus* an insertion. A word-for-word correct dosage line was
+scoring 57% WER.
+
+`english_normalizer` now splits digit+unit compounds (`400mg` → `400 mg`) for
+a fixed list of real units, so `covid19` and `b12` are untouched. Corrected:
+WER 11.95% → 9.28%, `narration_entity` 80.39% → 27.74%. Two regression tests
+pin it.
+
+The run file was re-scored, not re-run — no GPU time was spent on the fix,
+which is the whole reason scoring is a separate pass over saved observations.
+
+### Caveats
+
+- n = 100, CI 6.98%–12.39%. Adequate to expose failure modes, not to rank two
+  close models.
+- Indian-English medical speech from one collection pipeline.
+- Reference quality is not perfect: the model was charged for
+  `belladona` → `belladonna`, where it spelled the drug correctly and the
+  reference did not. At 9% WER, reference typos are a non-trivial slice.
+- `--model-arg language=en` skips language detection.
+
+### Reproduce
+
+```bash
+.venv-asr/bin/python run_eval.py run --dataset eka_medical_complex \
+    --model whisper-hf:openai/whisper-large-v3 --model-arg language=en \
+    --group-by recording_context type_concept --tag whisper-large-v3__eka-medical
+```
 
 ## 2026-08-28 · openai/whisper-large-v3
 
