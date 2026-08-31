@@ -53,3 +53,16 @@ def test_registry():
         assert "unknown normalizer" in str(e)
     else:
         raise AssertionError("expected ValueError")
+
+
+def test_dosage_units_split_so_spacing_is_not_an_error():
+    # A correct transcript that writes "100 mg" must not be charged for the
+    # reference's compact "100mg" -- this cost 57% WER on a drug line before.
+    assert english_normalizer("100mg") == english_normalizer("100 mg")
+    assert english_normalizer("5ml") == english_normalizer("5 ml")
+    assert english_normalizer("dolo 650mg tablet") == english_normalizer("dolo 650 mg tablet")
+
+
+def test_unit_split_leaves_non_units_alone():
+    assert english_normalizer("covid19") == "covid19"
+    assert english_normalizer("b12") == "b12"
