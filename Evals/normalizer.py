@@ -164,6 +164,14 @@ def _words_to_digits(tokens: list[str]) -> list[str]:
 
 _NUM_SUFFIX = re.compile(r"^(\d+)(st|nd|rd|th|s)$")
 
+# "400mg" and "400 mg" are the same dosage, but as tokens they score as a
+# substitution plus an insertion. Medical references write the compact form
+# while most models emit the spaced one, so without this split a transcript
+# that is word-for-word correct can score 57% WER on a drug-dosage line.
+# Only real measurement units are split, so "covid19" is left alone.
+_UNIT_COMPOUND = re.compile(
+    r"^(\d+(?:\.\d+)?)(mg|mcg|ml|kg|g|l|iu|mm|cm|ms|hz|units?|tablets?|tabs?)$")
+
 
 def english_normalizer(text: str, drop_fillers: bool = True,
                        spell_numbers: bool = True) -> str:
@@ -194,6 +202,10 @@ def english_normalizer(text: str, drop_fillers: bool = True,
         if m:
             tok = m.group(1)
         tok = tok.replace(",", "")
+        unit = _UNIT_COMPOUND.match(tok)   # 400mg -> 400 mg
+        if unit:
+            result.extend([unit.group(1), unit.group(2)])
+            continue
         result.append(tok)
 
     if spell_numbers:
