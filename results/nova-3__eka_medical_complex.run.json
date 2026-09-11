@@ -1,0 +1,2886 @@
+{
+  "model": {
+    "name": "nova-3",
+    "class": "DeepgramModel",
+    "model_id": "nova-3",
+    "base_url": "https://api.deepgram.com/v1/listen",
+    "language": "en",
+    "smart_format": true,
+    "diarize": false
+  },
+  "dataset": {
+    "name": "eka_medical_complex",
+    "manifest": "eka_medical_complex/metadata.jsonl",
+    "n_samples": 100,
+    "audio_seconds": 1551.1579999999997
+  },
+  "config": {
+    "concurrency": 4,
+    "warmup": true,
+    "max_retries": 1,
+    "request_delay": 0.0,
+    "normalizer": "english",
+    "cli": "run --dataset eka_medical_complex --model deepgram:nova-3 --concurrency 4 --model-arg language=en --model-arg smart_format=true"
+  },
+  "environment": {
+    "hostname": "DESKTOP-V3O86IJ",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "python": "3.10.12",
+    "cpu_count": 8
+  },
+  "wall_s": 17.810290093999356,
+  "warmup_s": 1.001000782707706e-06,
+  "started_at": "2026-09-11T10:16:10+00:00",
+  "records": [
+    {
+      "id": "conversation-000-0584e245",
+      "duration": 25.1,
+      "reference": "Dolo 650 tablet thrice a day after meals for 5 days. Panto DSR 40 for 6 days, once a day before breakfast, and give gelusil tablet, give Eno sachet, and also take Calpol, take glimepiride.",
+      "hypothesis": "Dolo six fifty tablet, thrice a day after meals for five days. Pantop DSR forty for six days, once a day before breakfast, and give Jelucil tablet, give EnoSeche, and also take Calpol. Take glimepiride,",
+      "latency_s": 1.8094933799984574,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Dolo 650",
+        "tablet",
+        "thrice a day",
+        "after meals",
+        "5 days",
+        "Panto DSR 40",
+        "6 days",
+        "once a day",
+        "before breakfast",
+        "gelusil",
+        "tablet",
+        "Eno",
+        "sachet",
+        "Calpol",
+        "glimepiride"
+      ],
+      "extra": {
+        "request_s": 1.8085042130005604,
+        "confidence": 0.9350586,
+        "audio_seconds": 25.1,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-001-99a7d23d",
+      "duration": 14.28,
+      "reference": "Zecuf cough syrup 3 times a day for 5 days. Allegra, 120 mg 2 times a day for 5 days, and vitamin D and B 3 times a day for a week.",
+      "hypothesis": "Zika cough syrup, five three times a day for five days. Allegra, one twenty mg, two times a day for five days, and vitamin D and B, three times a day for a week.",
+      "latency_s": 1.5773723940001219,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Zecuf cough syrup",
+        "3 times a day",
+        "5 days",
+        "Allegra",
+        "120 mg",
+        "2 times a day",
+        "5 days",
+        "vitamin D",
+        "B",
+        "3 times a day",
+        "week"
+      ],
+      "extra": {
+        "request_s": 1.5758848590012349,
+        "confidence": 0.9980469,
+        "audio_seconds": 14.28,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-002-435f2efb",
+      "duration": 20.3,
+      "reference": "Patient has fever, headache, back pain, leg pain all over the body, I recommend to give Dolo 650 tablet thrice a day for 6 days, and I also want to give Pantop DSR for 7 days. Ask patient to come after 12 days and give thyroxine 25 mcg for 15 days.",
+      "hypothesis": "Patient has fever, headache, back pain, leg pain all over the body. I recommend to give Dolo six fifty tablet thrice a day for six days, and I also want to give Pantop DSR for seven days. Ask patient to come after twelve days and give thyroxine twenty five mcg for fifteen days",
+      "latency_s": 1.8906257750022633,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "fever",
+        "headache",
+        "back pain",
+        "leg pain",
+        "Dolo 650",
+        "tablet",
+        "thrice a day",
+        "6 days",
+        "Pantop DSR",
+        "7 days",
+        "12 days",
+        "thyroxine",
+        "25 mcg",
+        "15 days"
+      ],
+      "extra": {
+        "request_s": 1.8888102870005241,
+        "confidence": 0.99902344,
+        "audio_seconds": 20.3,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-003-2e1c9641",
+      "duration": 25.1,
+      "reference": "Give patient Dolo 650 tablet 3 times a day. Give Pantop DSR. Give Pantoprazole, give glimepiride, give metformin. Give thyroxine, also gelusil tablet, eno sachet, also recommend volini, and then.",
+      "hypothesis": "Give patient Dolo six fifty tablet three times a day. Give Pantop DSR. Give pantoprazole. Give give metformin. Give thyroxine. Also, Jelucil tablet, enosachet, also recommend Valini. And then",
+      "latency_s": 1.949968823002564,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Dolo 650 tablet",
+        "3 times a day",
+        "Pantop DSR",
+        "Pantoprazole",
+        "glimepiride",
+        "metformin",
+        "thyroxine",
+        "gelusil tablet",
+        "eno sachet",
+        "volini"
+      ],
+      "extra": {
+        "request_s": 1.9482023499986099,
+        "confidence": 0.9921875,
+        "audio_seconds": 25.1,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-004-ef6d8c56",
+      "duration": 25.0,
+      "reference": "Patient mother has diabetes mellitus type 2. Patient should do complete body health checkup. Also, since it's a malaria season, patient should do malaria antigen test and dengue antigen test to see if that is causing the fever. Meanwhile, patient can take Dolo 650 tablet 3 times a day after meals for 6 days. Patient should continue Pantop DSR 40 mg tablet before breakfast for 20 days. Patient should continue temisartan.",
+      "hypothesis": "Patient mother has diabetes mellitus type two. Patient should do complete body health checkup. Also, since it's a malaria season, patient should do malaria antigen test and dengue antigen test to see if that is causing the fever. Meanwhile, patient can take Dolo fifty tablet three times a day after meals for six days. Patient should continue Pantop DSR forty mg tablet before breakfast for twenty days. Patient should continue telmisartan twin",
+      "latency_s": 2.1536679470009403,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "diabetes mellitus type 2",
+        "complete body health checkup",
+        "malaria antigen test",
+        "dengue antigen test",
+        "fever",
+        "Dolo 650",
+        "3 times a day",
+        "after meals",
+        "6 days",
+        "Pantop DSR 40 mg",
+        "before breakfast",
+        "20 days",
+        "temisartan"
+      ],
+      "extra": {
+        "request_s": 2.1525704499981657,
+        "confidence": 0.9980469,
+        "audio_seconds": 25.0,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-005-c79ee370",
+      "duration": 25.844,
+      "reference": "Belladona--Ergotamine--Phenobarbital contains Belladonna/Ergotamine/Phenobarbital, which are  anticholinergic, barbiturate, and ergot agents. Belladona is prescribed for nervousness and tension that falls under menopausal symptoms. This medication is also prescribed for treating heart/blood vessel disorder, stomach disorder and headache.",
+      "hypothesis": "Belledona ergotamine phenobarbital contains Belledona ergotamine or phenobarbital which are anticholinergic, barbiturate and ergot agents. Belladonna is prescribed for nervousness and tension that falls under menopausal symptoms. This medication is also prescribed for treating heartblood",
+      "latency_s": 2.090011626998603,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Belladona--Ergotamine--Phenobarbital",
+        "Belladonna",
+        "Ergotamine",
+        "Phenobarbital",
+        "anticholinergic",
+        "barbiturate",
+        "ergot",
+        "nervousness",
+        "tension",
+        "menopausal symptoms",
+        "heart/blood vessel disorder",
+        "stomach disorder",
+        "headache"
+      ],
+      "extra": {
+        "request_s": 2.089369073997659,
+        "confidence": 0.99609375,
+        "audio_seconds": 25.843813,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-006-f28d9266",
+      "duration": 19.8,
+      "reference": "And mild body ache since one day. Uh, please write medications, Crocin 500 mg twice a day after food for 2 days, then SOS for fever. Benadryl syrup 5 ml twice a day.",
+      "hypothesis": "And mild body ache since one day. Please write medications. Crocin five hundred mg twice a day after food for two days, then SOS for fever. Benadryl syrup, five ml, twice a day.",
+      "latency_s": 1.8938551520004694,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "mild body ache",
+        "Crocin 500 mg",
+        "twice a day",
+        "after food",
+        "2 days",
+        "SOS",
+        "fever",
+        "Benadryl syrup",
+        "5 ml",
+        "twice a day"
+      ],
+      "extra": {
+        "request_s": 1.893249824999657,
+        "confidence": 0.9760742,
+        "audio_seconds": 19.8,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-007-674ce469",
+      "duration": 11.54,
+      "reference": "Eliquis 5mg Tablet is a medicine known as an anticoagulant or blood thinner. It helps prevent and treat blood clots. It is used to reduce the risk of stroke and heart attack.",
+      "hypothesis": "Eliquis five mg tablet is a medicine known as an anticoagulant or blood thinner. It helps prevent and treat blood clots. It is used to reduce the risk of stroke and heart attack",
+      "latency_s": 0.6703135399984603,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Eliquis",
+        "5mg",
+        "Tablet",
+        "anticoagulant",
+        "blood thinner",
+        "blood clots",
+        "stroke",
+        "heart attack"
+      ],
+      "extra": {
+        "request_s": 0.6697746440004266,
+        "confidence": 0.9970703,
+        "audio_seconds": 11.540375,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-008-ac05040f",
+      "duration": 15.6,
+      "reference": "Phenobarbital is a barbiturate, prescribed for seizures and as a sedative to relieve anxiety. Phenobarbital works by slowing activity in the brain. When should Phenobarbital not to be taken Hypersensitivity. What is the dosage of Phenobarbital",
+      "hypothesis": "Phenobarbital is a barbiturate prescribed for seizures and as a sedative to relieve anxiety. Phenobarbital works by slowing activity in the brain. When should phenobarbital not be taken? Hypersensitivity. What is the dosage of phenobarbital?",
+      "latency_s": 0.7052901050010405,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Phenobarbital",
+        "barbiturate",
+        "seizures",
+        "sedative",
+        "anxiety",
+        "Phenobarbital",
+        "brain",
+        "Phenobarbital",
+        "Hypersensitivity",
+        "dosage"
+      ],
+      "extra": {
+        "request_s": 0.7047388379978656,
+        "confidence": 0.99785155,
+        "audio_seconds": 15.6,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-009-6f33ab31",
+      "duration": 25.0,
+      "reference": "Chest examination shows raz in the bases, which is a little unusual, and diffuse rhonchi on both lung fields. My asse. We asked for a lung function test, which shows so and so, so and so, and so and so. We also asked for a pheno which is showing an elevated value. Overall diagnosis is uncontrolled asthma. At this point, he will be treated.",
+      "hypothesis": "Chest examination shows Ras in the basis, which is a little unusual, and diffuse runci on both lung fields. May I ask... We asked for a lung function test, which shows so and so, so and so, and so and so. We've also asked for a FeNO, which is showing an elevated value. Overall diagnosis is uncontrolled asthma. At this point, he will be treated",
+      "latency_s": 0.7239180780015886,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Chest examination",
+        "raz in the bases",
+        "diffuse rhonchi",
+        "lung fields",
+        "lung function test",
+        "pheno",
+        "elevated value",
+        "uncontrolled asthma"
+      ],
+      "extra": {
+        "request_s": 0.7233283240020683,
+        "confidence": 0.99609375,
+        "audio_seconds": 25.0,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-010-d2e1ce02",
+      "duration": 14.64,
+      "reference": "Zecort 30mg Tablet belongs to a group of medicines called steroids. It is used for treatment of various diseases and conditions such as allergic conditions, asthma, cancer, rheumatic disorder, and skin and eye disorders.",
+      "hypothesis": "Zikot thirty mg tablet belongs to a group of medicines called steroids. It is used for treatment of various diseases and conditions such as allergic conditions, asthma, cancer, rheumatic disorder, and skin and eye disorders.",
+      "latency_s": 1.0228734449992771,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Zecort",
+        "30mg",
+        "Tablet",
+        "steroids",
+        "allergic conditions",
+        "asthma",
+        "cancer",
+        "rheumatic disorder",
+        "eye disorders"
+      ],
+      "extra": {
+        "request_s": 1.0222600309971313,
+        "confidence": 0.99902344,
+        "audio_seconds": 14.64,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-011-574bb482",
+      "duration": 13.247,
+      "reference": "Mianserin is tetracyclic antidepressant TeCA, prescribed for depression. Mianserin prevents re- absorption of noradrenaline back into the nerve cells in the brain. When should Mianserin not to be taken",
+      "hypothesis": "Mianserin is a tetracyclic antidepressant prescribed for depression. Mianserin prevents reabsorption of noradrenaline back into the nerve cells in the brain. When should mianserin not be taken?",
+      "latency_s": 0.8504195569985313,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Mianserin",
+        "tetracyclic antidepressant",
+        "TeCA",
+        "depression",
+        "Mianserin",
+        "noradrenaline",
+        "nerve cells",
+        "brain",
+        "Mianserin"
+      ],
+      "extra": {
+        "request_s": 0.8499674929989851,
+        "confidence": 0.99316406,
+        "audio_seconds": 13.247,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-012-cefaf295",
+      "duration": 10.56,
+      "reference": "Minocyn 100mg Tablet is an antibiotic medicine used to treat bacterial infections in your body. It is effective in some infections of the lungs, urinary tract, eyes, and others.",
+      "hypothesis": "Minocin one hundred milligrams tablet is an antibiotic medicine used to treat bacterial infections in your body. It is effective in some infections of the lungs, urinary tract, eyes, and others.",
+      "latency_s": 0.5847209599996859,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Minocyn",
+        "100mg",
+        "Tablet",
+        "antibiotic",
+        "bacterial infections",
+        "infections of the lungs",
+        "urinary tract",
+        "eyes"
+      ],
+      "extra": {
+        "request_s": 0.5841856940023717,
+        "confidence": 0.9970703,
+        "audio_seconds": 10.56,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-013-cf724b7d",
+      "duration": 24.5,
+      "reference": "Amlodopine, amlodipine, Amlowas 5 mg, 1 tablet once daily in the morning. Continue as prescribed. Monitor blood pressure regularly, avoid excessive salt intake. Advise: follow balance diet, rich in fibre and low in sodium. Engage in moderate physical activities such as walking for at least 30 minutes daily.",
+      "hypothesis": "Amlodipine amlodipine, Amlovas five mg, one tablet once daily in the morning. Continuous prescribed. Monitor blood pressure regularly. Avoid excessive salt intake. Advised, follow balanced diet rich in fiber and low in sodium. Engage in moderate physical activity such as walking for at least thirty minutes daily.",
+      "latency_s": 0.7425667019997491,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Amlodopine",
+        "amlodipine",
+        "Amlowas 5 mg",
+        "1 tablet",
+        "blood pressure",
+        "excessive salt intake",
+        "balance diet",
+        "rich in fibre",
+        "low in sodium",
+        "moderate physical activities",
+        "walking for at least 30 minutes daily"
+      ],
+      "extra": {
+        "request_s": 0.7417868260017713,
+        "confidence": 0.9970703,
+        "audio_seconds": 24.5,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-014-b11518e9",
+      "duration": 25.024,
+      "reference": "Yeah so, so this is a chrome extension where we are sort of demoing, and then we'll also at the end of it we'll show like how this can be sort of leveraged to fill literally the prescription elements. One thing is like, like it doesn't have to be a robotic or a you know only medical conversations, because in reality there are so many things going on here and there there are so many interruptions from staff and like we will",
+      "hypothesis": "Yeah. So so this is a Chrome extension where we are sort of demoing, and then we'll also at the end of it, we'll show, like, how this can be sort of leveraged to fill, literally, the prescription anyways. One thing is, like, like, it doesn't have to be a robotic or a, you know, only medical conversations because in reality, there are so many things going on here and there. There are so many interruptions from staff. And, like, we will",
+      "latency_s": 1.1250448340033472,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "prescription"
+      ],
+      "extra": {
+        "request_s": 1.123987629001931,
+        "confidence": 0.984375,
+        "audio_seconds": 25.024,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-015-0df6403d",
+      "duration": 11.12,
+      "reference": "Oxa 200mg Tablet is an antibiotic, used in the treatment of bacterial infections. It is also used in treating infections of the urinary tract, nose, throat, skin and soft tissues and lungs pneumonia.",
+      "hypothesis": "OXR two hundred mg tablet is an antibiotic used in the treatment of bacterial infections. It is also used in treating infections of the urinary tract, nose, throat, skin, and soft tissues, and lung pneumonia.",
+      "latency_s": 0.8779391719981504,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Oxa 200mg Tablet",
+        "antibiotic",
+        "bacterial infections",
+        "infections",
+        "urinary tract",
+        "nose",
+        "throat",
+        "skin",
+        "soft tissues",
+        "lungs",
+        "pneumonia"
+      ],
+      "extra": {
+        "request_s": 0.8772961499998928,
+        "confidence": 0.99853516,
+        "audio_seconds": 11.12,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-016-0ac80678",
+      "duration": 25.0,
+      "reference": "like it's spreading. Oh, okay. That doesn't sound good. Okay, let me let me look at it. And cough jo aapne bola, yeh like aapko kab se hai? Like cough kab se ho raha hai? Yeh I think almost , paanch din almost ho gaye hain. Paanch din se ho raha hai? Yeah yeah. And is it something like do you have this cough when you are lying down or anytime? When, when I , when I get in a sitting position while lying down like, when I just stand up. Okay, that time it",
+      "hypothesis": "Like, it's spreading. Oh, okay. That doesn't sound good. Okay. Let me let me look at it. And cough like cough cough Yeah. Think almost almost. Over. Parched in so long. Yeah. Yeah. And is it something like or do you have this cuff when you're lying down? Or anywhere? I when I get in a sitting position while lying down, like Okay. Back time with",
+      "latency_s": 1.3657749759986473,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "cough",
+        "cough",
+        "cough",
+        "cough"
+      ],
+      "extra": {
+        "request_s": 1.3650733360009326,
+        "confidence": 0.97314453,
+        "audio_seconds": 25.0,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-017-2201af68",
+      "duration": 14.954,
+      "reference": "Aquiris 6.25mg Tablet is a diuretic water pill medicine used to treat hypertension high blood pressure. This medicine reduces excess fluid levels in the body and treats edema fluid overload associated with heart, liver, kidney, or lung disease.",
+      "hypothesis": "Aquarius six point two five mg tablet is a diuretic water pill medicine used to treat hypertension, high blood pressure. This medicine reduces excess fluid levels in the body and treat edema fluid overload associated with heart, liver, kidney, or lung disease.",
+      "latency_s": 0.4865083139993658,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Aquiris 6.25mg Tablet",
+        "diuretic",
+        "water pill",
+        "hypertension",
+        "high blood pressure",
+        "excess fluid levels",
+        "edema",
+        "fluid overload",
+        "lung disease"
+      ],
+      "extra": {
+        "request_s": 0.4860780449998856,
+        "confidence": 0.9946289,
+        "audio_seconds": 14.953688,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-018-5bb9ebb7",
+      "duration": 12.64,
+      "reference": "Phexin BD 375mg Tablet is an antibiotic medicine used to treat bacterial infections in your body. It is effective in infections of the lungs, ears, throat, urinary tract, skin, soft tissues, bones, and joints.",
+      "hypothesis": "Phexin BD three seventy five milligram tablet is an antibiotic medicine used to treat bacterial infections in your body. It is effective in infections of the lungs, ears, throat, urinary tract, skin, soft tissues, bones, and joints.",
+      "latency_s": 0.645888481001748,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Phexin BD 375mg Tablet",
+        "antibiotic",
+        "bacterial infections",
+        "infections of the lungs",
+        "urinary tract",
+        "skin",
+        "soft tissues",
+        "bones",
+        "joints"
+      ],
+      "extra": {
+        "request_s": 0.6453785330013488,
+        "confidence": 0.9970703,
+        "audio_seconds": 12.64,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-019-5b846816",
+      "duration": 9.84,
+      "reference": "Azikem 250mg Tablet is an antibiotic used to treat various types of bacterial infections of the respiratory tract, ear, nose, throat, lungs, skin, and eye in adults and children.",
+      "hypothesis": "Azecam two fifty milligram tablet is an antibiotic used to treat various types of bacterial infections of the respiratory tract ear, nose, throat, lung, skin, and eye in adults and children.",
+      "latency_s": 0.8264133490010863,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Azikem 250mg Tablet",
+        "antibiotic",
+        "bacterial infections",
+        "respiratory tract",
+        "ear",
+        "nose",
+        "throat",
+        "lungs",
+        "skin",
+        "eye"
+      ],
+      "extra": {
+        "request_s": 0.8261270869988948,
+        "confidence": 0.99609375,
+        "audio_seconds": 9.84,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-020-ea458870",
+      "duration": 22.43,
+      "reference": "Nepafenac Ophthalmic is a non-steroidal anti-inflammatory drug NSAID, prescribed for eye pain, redness, and swelling in patients who are recovering from cataract surgery. Nepafenac reduces pain and inflammation in the eyes. When should Nepafenac Ophthalmic not to be taken",
+      "hypothesis": "Nepafinac ophthalmic is a nonsteroidal anti inflammatory drug prescribed for eye pain, redness, and swelling in patients who are recovering from cataract surgery. Nepafenac reduces pain and inflammation in the eyes. When should nepafenac ophthalmic not to be taken?",
+      "latency_s": 0.8424625490006292,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Nepafenac Ophthalmic",
+        "non-steroidal anti-inflammatory drug",
+        "NSAID",
+        "eye pain",
+        "redness",
+        "swelling",
+        "cataract surgery",
+        "Nepafenac",
+        "pain",
+        "inflammation",
+        "Nepafenac Ophthalmic"
+      ],
+      "extra": {
+        "request_s": 0.8419654659992375,
+        "confidence": 0.99609375,
+        "audio_seconds": 22.4305,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-021-571565d4",
+      "duration": 20.4,
+      "reference": "On a GINA 3 protocol, the treatment will include education and counselling, which is also being done with using, aids given to him, and additionally we will start inhalers on him. The inhalers include Foracort , 200 two puffs twice a day synchro breathe.",
+      "hypothesis": "On a GINA three protocol, the treatment will include education and counseling, which is also being done with using aids given to him. And, additionally, we will start inhalers on him. The inhalers include Foracard two hundred two puffs twice a day SyncroBreathe.",
+      "latency_s": 0.6084829430001264,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "GINA 3",
+        "education and counselling",
+        "aids",
+        "inhalers",
+        "Foracort",
+        "200",
+        "two puffs twice a day",
+        "synchro breathe"
+      ],
+      "extra": {
+        "request_s": 0.6079942480027967,
+        "confidence": 0.9951172,
+        "audio_seconds": 20.4,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-022-c9cb38a7",
+      "duration": 21.2,
+      "reference": "After food for 5 days. Steam inhalation 3 to 4 times a day for 5 days. Neurobion Fort once a day in the afternoon after food for 5 days. Salt water lukewarm gargle thrice a day for 5 days.",
+      "hypothesis": "After food for five days. Steam inhalation, three to four times a day for five days. Neurobion, fourth, once a day in the afternoon. After food for five days. Salt water lukewarm gargle, thrice a day for five days.",
+      "latency_s": 0.9000819819993922,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "After food",
+        "Steam inhalation",
+        "3 to 4 times a day",
+        "Neurobion Fort",
+        "once a day",
+        "afternoon after food",
+        "Salt water lukewarm gargle",
+        "thrice a day"
+      ],
+      "extra": {
+        "request_s": 0.8995354780017806,
+        "confidence": 0.9970703,
+        "audio_seconds": 21.2,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-023-8294d81e",
+      "duration": 11.947,
+      "reference": "Olox 200mg Tablet is an antibiotic, used in the treatment of bacterial infections. It is also used in treating infections of the urinary tract, nose, throat, skin and soft tissues and lungs pneumonia.",
+      "hypothesis": "Olox two hundred mg tablet is an antibiotic used in the treatment of bacterial infections. It is also used in treating infections of the urinary tract, nose, throat, skin, and soft tissues, and lungs pneumonia.",
+      "latency_s": 1.3425368000025628,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Olox 200mg Tablet",
+        "antibiotic",
+        "bacterial infections",
+        "infections",
+        "urinary tract",
+        "nose",
+        "throat",
+        "skin",
+        "soft tissues",
+        "lungs",
+        "pneumonia"
+      ],
+      "extra": {
+        "request_s": 1.3418488890019944,
+        "confidence": 0.99609375,
+        "audio_seconds": 11.946688,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-024-3bb0a720",
+      "duration": 14.06,
+      "reference": "Allegra 120mg Tablet is an anti-allergy medicine used in the treatment of allergic symptoms such as runny nose, congestion or stuffiness, sneezing, itching, swelling, and watery eyes. It also helps treat skin allergies with itching, redness or swelling.",
+      "hypothesis": "Allegra one hundred twenty mg tablet is an anti allergy medicine used in treatment of allergic symptoms such as runny nose, congestion or stuffiness, sneezing, itching, swelling and watery eyes. It also helps treat skin allergies with itching.",
+      "latency_s": 0.6100206549999712,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Allegra 120mg Tablet",
+        "anti-allergy",
+        "allergic symptoms",
+        "runny nose",
+        "congestion",
+        "stuffiness",
+        "sneezing",
+        "itching",
+        "swelling",
+        "watery eyes",
+        "skin allergies",
+        "itching",
+        "redness",
+        "swelling"
+      ],
+      "extra": {
+        "request_s": 0.6098622860008618,
+        "confidence": 0.97998047,
+        "audio_seconds": 14.059688,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-025-d28e392c",
+      "duration": 14.08,
+      "reference": "Fexita 120mg Tablet is an anti-allergy medicine used in the treatment of allergic symptoms such as runny nose, congestion or stuffiness, sneezing, itching, swelling, and watery eyes. It also helps treat skin allergies with itching, redness or swelling.",
+      "hypothesis": "Teixita one twenty mg tablet is an antiallergic medicine used in treatment of allergic symptoms such as runny nose, congestion or stuffiness, sneezing, itching, swelling, and watery eyes. It also helps treat skin allergies with itching, redness, or swelling.",
+      "latency_s": 0.5161656569980551,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Fexita 120mg Tablet",
+        "anti-allergy",
+        "allergic symptoms",
+        "runny nose",
+        "congestion",
+        "stuffiness",
+        "sneezing",
+        "itching",
+        "swelling",
+        "watery eyes",
+        "skin allergies",
+        "itching",
+        "redness",
+        "swelling"
+      ],
+      "extra": {
+        "request_s": 0.515491023001232,
+        "confidence": 0.99609375,
+        "audio_seconds": 14.08,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-026-0e03263b",
+      "duration": 13.491,
+      "reference": "Clomiphene is an ovulatory stimulant, prescribed for infertility due to anovulation. Clomiphene increases production of gonadotropins  and causes the ovaries to release 1 or more eggs. When should Clomiphene not to be taken",
+      "hypothesis": "Clomiphene is an ovulatory stimulator prescribed for infertility due to anovulation. Clomiphene increases production of gonadotropins and causes the ovaries to release one or more eggs. When should clomiphene not to be taken?",
+      "latency_s": 0.8137812390014005,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Clomiphene",
+        "ovulatory stimulant",
+        "infertility",
+        "anovulation",
+        "Clomiphene",
+        "gonadotropins",
+        "ovaries",
+        "eggs",
+        "Clomiphene"
+      ],
+      "extra": {
+        "request_s": 0.8131440139986807,
+        "confidence": 0.99609375,
+        "audio_seconds": 13.490812,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-027-0ab95454",
+      "duration": 16.8,
+      "reference": "Nova CV 500mg/125mg Tablet is a penicillin-type of antibiotic that helps your body fight infections caused by bacteria. It is used to treat infections of the lungs e.g., pneumonia, ear, nasal sinus, urinary tract, skin and soft tissue.",
+      "hypothesis": "Nova CV five hundred mg by one hundred twenty five mg tablet is a penicillin type of antibiotic that helps your body fight infections caused by bacteria. It is used to treat infections of the lungs, example pneumonia, ear, nasal sinus, urinary tract, skin and soft tissue",
+      "latency_s": 0.5293491310003446,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Nova CV 500mg/125mg Tablet",
+        "penicillin",
+        "antibiotic",
+        "infections",
+        "bacteria",
+        "pneumonia",
+        "ear",
+        "nasal sinus",
+        "urinary tract",
+        "skin",
+        "soft tissue"
+      ],
+      "extra": {
+        "request_s": 0.5285711079995963,
+        "confidence": 0.9941406,
+        "audio_seconds": 16.8,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-028-bf03daf6",
+      "duration": 15.929,
+      "reference": "Zupar 400mg/325mg Tablet contains two painkiller medicines. They work together to reduce pain, fever, and inflammation. It is used to treat many conditions such as headache, muscle pain, pain during periods, toothache and joint pain.",
+      "hypothesis": "Zuper four hundred milligram, three twenty five milligram tablet contains two painkiller medicines. They work together to reduce pain, fever, and inflammation. It is used to treat many conditions such as headache, muscle pain, pain during periods, toothache, and joint pain.",
+      "latency_s": 0.6846130359990639,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Zupar 400mg/325mg Tablet",
+        "painkiller",
+        "pain",
+        "fever",
+        "inflammation",
+        "headache",
+        "muscle pain",
+        "pain during periods",
+        "toothache",
+        "joint pain"
+      ],
+      "extra": {
+        "request_s": 0.6844012840010691,
+        "confidence": 0.9980469,
+        "audio_seconds": 15.928938,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-029-b597be8a",
+      "duration": 12.191,
+      "reference": "Leflox 500mg Tablet is an antibiotic, used in the treatment of bacterial infections. It is also used in treating infections of the urinary tract, nose, throat, skin and soft tissues and lungs pneumonia.",
+      "hypothesis": "Leflox five hundred mg tablet is an antibiotic used in the treatment of bacterial infections. It's also used in treating infections of the urinary tract, nose, throat, skin, and soft tissues, and lungs. Pneumonia.",
+      "latency_s": 0.2847894680016907,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Leflox 500mg Tablet",
+        "antibiotic",
+        "bacterial infections",
+        "infections",
+        "urinary tract",
+        "nose",
+        "throat",
+        "skin",
+        "soft tissues",
+        "lungs",
+        "pneumonia"
+      ],
+      "extra": {
+        "request_s": 0.2842887970000447,
+        "confidence": 0.9980469,
+        "audio_seconds": 12.1905,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-030-5dc12289",
+      "duration": 14.954,
+      "reference": "Esjoy 10mg Tablet is widely prescribed to treat depression and other mental health conditions like anxiety, panic disorder, and obsessive-compulsive disorder. It is a type of antidepressant known as a selective serotonin reuptake inhibitor SSRI.",
+      "hypothesis": "SJoy ten milligram tablet is widely prescribed to treat depression and other mental health conditions like anxiety, panic disorder, and obsessive compulsive disorder. It is a type of antidepressant known as a selective serotonin reuptake inhibitor, SSRI.",
+      "latency_s": 1.088672426998528,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Esjoy 10mg Tablet",
+        "depression",
+        "anxiety",
+        "panic disorder",
+        "obsessive-compulsive disorder",
+        "antidepressant",
+        "selective serotonin reuptake inhibitor",
+        "SSRI"
+      ],
+      "extra": {
+        "request_s": 1.0881758440009435,
+        "confidence": 0.99902344,
+        "audio_seconds": 14.953688,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-031-e248d438",
+      "duration": 10.646,
+      "reference": "Zithro 500mg Tablet is an antibiotic used to treat various types of bacterial infections of the respiratory tract, ear, nose, throat, lungs, skin, and eye in adults and children.",
+      "hypothesis": "Zithrom five hundred mg tablet is an antibiotic used to treat various types of bacterial infections of the respiratory tract, ear, nose, throat, lungs, skin, and eye in adults and children.",
+      "latency_s": 1.0806539469995187,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Zithro 500mg Tablet",
+        "antibiotic",
+        "bacterial infections",
+        "respiratory tract",
+        "ear",
+        "nose",
+        "throat",
+        "lungs",
+        "skin",
+        "eye"
+      ],
+      "extra": {
+        "request_s": 1.0801553480014263,
+        "confidence": 0.9951172,
+        "audio_seconds": 10.646375,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-032-471d5ff5",
+      "duration": 16.091,
+      "reference": "Atracurium is a neuromuscular-blocking agent,  used as an adjuvant in anesthesia. This medication provides relaxation of skeletal muscles during surgery. When should Atracurium not to be taken Hypersensitivity. What is the dosage of Atracurium",
+      "hypothesis": "Atracurium is a neuromuscular blocking agent used as an adjuvant in anesthesia. This medication provides relaxation of skeletal muscles during surgery. When should Atracurium not to be taken? Hypersensitivity What is the dosage of Atracurium?",
+      "latency_s": 1.1444747789973917,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Atracurium",
+        "neuromuscular-blocking agent",
+        "anesthesia",
+        "relaxation of skeletal muscles",
+        "surgery",
+        "Atracurium",
+        "Hypersensitivity",
+        "Atracurium"
+      ],
+      "extra": {
+        "request_s": 1.14390229700075,
+        "confidence": 0.9863281,
+        "audio_seconds": 16.091438,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-033-b10849bf",
+      "duration": 20.317,
+      "reference": "Hydrocodone and Chlorpheniramine is a combination of antihistamine and narcotic cough suppressant, prescribed for relief of cough and respiratory symptoms due to allergy or cold. Hydrocodone blocks allergic reactions, reduces the production of mucus and relieves pain.",
+      "hypothesis": "Hydrocodone and chlorpheniramine is a combination of antihistamine and narcotic cough suppressant prescribed for relief of cough and respiratory symptoms due to allergy or cold. Hydrocodone blocks allergic reactions, reduces the production of mucus, and relieves pain.",
+      "latency_s": 0.5061685440014116,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Hydrocodone",
+        "Chlorpheniramine",
+        "antihistamine",
+        "narcotic cough suppressant",
+        "cough",
+        "respiratory symptoms",
+        "allergy",
+        "cold",
+        "allergic reactions",
+        "mucus",
+        "pain"
+      ],
+      "extra": {
+        "request_s": 0.5056885659978434,
+        "confidence": 0.9970703,
+        "audio_seconds": 20.3175,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-034-2a8749e8",
+      "duration": 15.6,
+      "reference": "Esitor 10mg Tablet is widely prescribed to treat depression and other mental health conditions like anxiety, panic disorder, and obsessive-compulsive disorder. It is a type of antidepressant known as a selective serotonin reuptake inhibitor SSRI.",
+      "hypothesis": "Acetor ten mg tablet is widely prescribed to treat depression and other mental health conditions like anxiety, panic disorder, obsessive compulsive disorder. It is a type of antidepressant known as selective serotonin reuptake inhibitor SSRI.",
+      "latency_s": 0.5854756059998181,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Esitor 10mg Tablet",
+        "depression",
+        "anxiety",
+        "panic disorder",
+        "obsessive-compulsive disorder",
+        "antidepressant",
+        "selective serotonin reuptake inhibitor",
+        "SSRI"
+      ],
+      "extra": {
+        "request_s": 0.585079267002584,
+        "confidence": 0.99902344,
+        "audio_seconds": 15.6,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-035-08432809",
+      "duration": 11.703,
+      "reference": "Noralox 400mg Tablet is an antibiotic, used in the treatment of bacterial infections. It is also used in treating infections of the urinary tract, nose, throat, skin and soft tissues and lungs pneumonia.",
+      "hypothesis": "Norelox four hundred mg tablet is an antibiotic used in the treatment of bacterial infections. It is also used in treating infections of the urinary tract, nose, throat, skin, and soft tissues, and lungs pneumonia.",
+      "latency_s": 0.6663920400023926,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Noralox 400mg Tablet",
+        "antibiotic",
+        "bacterial infections",
+        "infections of the urinary tract",
+        "pneumonia"
+      ],
+      "extra": {
+        "request_s": 0.6657908720007981,
+        "confidence": 0.9970703,
+        "audio_seconds": 11.702875,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-036-d616d469",
+      "duration": 17.229,
+      "reference": "The patient has a history of steroid-induced hyperglycemia, mumps vaccine allergy since childhood, and an allergy to fluoroquinolone antibiotics. Additionally, the patient has a statin-induced myopathy and a known metformin allergy presenting with gastrointestinal distress.",
+      "hypothesis": "The patient has a history of steroid induced hyperglycemia, mumps vaccine allergy since childhood, and an allergy to fluoroquinolone antibiotics. Additionally, the patient has a statin induced myopathy and a known metformin allergy presenting with gastrointestinal distress.",
+      "latency_s": 1.048398928000097,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "steroid",
+        "hyperglycemia",
+        "mumps vaccine",
+        "fluoroquinolone antibiotics",
+        "statin",
+        "myopathy",
+        "metformin",
+        "gastrointestinal distress"
+      ],
+      "extra": {
+        "request_s": 1.0478569459992286,
+        "confidence": 0.9970703,
+        "audio_seconds": 17.22925,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-037-ac83f991",
+      "duration": 18.64,
+      "reference": "Mxson CV 500mg/125mg Tablet is a penicillin-type of antibiotic that helps your body fight infections caused by bacteria. It is used to treat infections of the lungs e.g., pneumonia, ear, nasal sinus, urinary tract, skin and soft tissue.",
+      "hypothesis": "Amexon CV five hundred mg by one twenty five mg tablet is a penicillin type of antibiotic that helps your body fight infections caused by bacteria. It is used to treat infections of the lungs, pneumonia, ear, nasal sinus, urinary tract, skin, and soft tissue.",
+      "latency_s": 0.502911925999797,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Mxson CV 500mg/125mg Tablet",
+        "penicillin",
+        "antibiotic",
+        "infections",
+        "bacteria",
+        "pneumonia",
+        "ear",
+        "nasal sinus",
+        "urinary tract",
+        "skin",
+        "soft tissue"
+      ],
+      "extra": {
+        "request_s": 0.5025126879991149,
+        "confidence": 0.99609375,
+        "audio_seconds": 18.64,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-038-6f938fa1",
+      "duration": 16.96,
+      "reference": "Almox 250 Capsule is a penicillin-type of antibiotic used to treat a variety of bacterial infections. It is effective in infections of the throat, ear, nasal sinuses, respiratory tract e.g., pneumonia, urinary tract, skin and soft tissue, and typhoid fever.",
+      "hypothesis": "Almox two fifty capsule is a penicillin type of antibiotic used to treat a variety of bacterial infections. It is effective in infections of the throat, ear, nasal sinuses, respiratory tract, example pneumonia, urinary tract, skin and soft tissue and typhoid fever.",
+      "latency_s": 1.0420792149998306,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Almox 250 Capsule",
+        "penicillin",
+        "antibiotic",
+        "bacterial infections",
+        "infections",
+        "throat",
+        "ear",
+        "nasal sinuses",
+        "respiratory tract",
+        "pneumonia",
+        "urinary tract",
+        "skin and soft tissue",
+        "typhoid fever"
+      ],
+      "extra": {
+        "request_s": 1.041493928001728,
+        "confidence": 0.9941406,
+        "audio_seconds": 16.96,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-039-6ec345f8",
+      "duration": 17.68,
+      "reference": "Ethambutol is an antibacterial agent, prescribed for tuberculosis TB. Ethambutol stops the growth of TB cells. When should Ethambutol not to be taken Contraindicated in patients with known optic neuritis optic nerve inflammation and hypersensitivity.",
+      "hypothesis": "Ethambutol is an antibacterial agent prescribed for tuberculosis. Ethambutol stops the growth of TB cells. When should Ethambutol not be taken? Contraindicated in patients with known optic neuritis, optic nerve inflammation, and hypersensitivity.",
+      "latency_s": 0.8844471759985026,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Ethambutol",
+        "antibacterial agent",
+        "tuberculosis",
+        "TB",
+        "Ethambutol",
+        "TB",
+        "Ethambutol",
+        "optic neuritis",
+        "optic nerve inflammation",
+        "hypersensitivity"
+      ],
+      "extra": {
+        "request_s": 0.8838070579986379,
+        "confidence": 0.99121094,
+        "audio_seconds": 17.68,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-040-fd983840",
+      "duration": 25.1,
+      "reference": "In the meanwhile, patients can take Dolo 650 three times a day, after meals for 6 days, and patients should take Pantop DSR 40 mg tablet for, 6 days before breakfast once a day. And, I advise patients to not have oily food, take enough rest, and, in case of, any emergency.",
+      "hypothesis": "In the meanwhile, patient can take Dolo six fifty three times a day after meals for six days, and patient should take Pantop DSR forty mg tablet for six days before breakfast once a day. And I advise patient to not have volley food, take enough rest. And in case of any emergency",
+      "latency_s": 0.5414114619998145,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Dolo 650",
+        "three times a day",
+        "after meals",
+        "6 days",
+        "Pantop DSR 40 mg",
+        "before breakfast",
+        "once a day",
+        "not have oily food",
+        "take enough rest"
+      ],
+      "extra": {
+        "request_s": 0.5410033340012887,
+        "confidence": 0.9970703,
+        "audio_seconds": 25.1,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-041-0ef6f439",
+      "duration": 17.229,
+      "reference": "Polymyxin, Bacitracin and Neomycin is an antibiotic, prescribed for eye and other bacterial infections. Polymyxin works by stopping the growth of bacteria. When should Polymyxin, Bacitracin and Neomycin not to be taken Hypersensitivity. What is the dosage of Polymyxin, Bacitracin and Neomycin",
+      "hypothesis": "Polymyxin, bacitracin, and neomycin is an antibiotic prescribed for eye and other bacterial infections. Polymyxin works by stopping the growth of bacteria. When would when should polymyxin, bacitracin, and neomycin not to be taken hypersensitivity?",
+      "latency_s": 0.6144962850012234,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Polymyxin",
+        "Bacitracin",
+        "Neomycin",
+        "antibiotic",
+        "eye and other bacterial infections",
+        "stopping the growth of bacteria",
+        "Hypersensitivity"
+      ],
+      "extra": {
+        "request_s": 0.6143058269990433,
+        "confidence": 0.9970703,
+        "audio_seconds": 17.22925,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-042-d43f0ddc",
+      "duration": 16.48,
+      "reference": "Polyclav 625mg Tablet is a penicillin-type of antibiotic that helps your body fight infections caused by bacteria. It is used to treat infections of the lungs e.g., pneumonia, ear, nasal sinus, urinary tract, skin and soft tissue.",
+      "hypothesis": "Polyclav six twenty five milligram tablet is a penicillin type of antibiotic that helps your body fight infections caused by bacteria. It is used to treat infections of the lungs for example pneumonia, ear, nasal sinus, urinary tract, skin and soft tissue",
+      "latency_s": 0.3077831770024204,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Polyclav 625mg Tablet",
+        "penicillin",
+        "antibiotic",
+        "infections",
+        "bacteria",
+        "pneumonia",
+        "ear",
+        "nasal sinus",
+        "urinary tract",
+        "skin",
+        "soft tissue"
+      ],
+      "extra": {
+        "request_s": 0.3072140210024372,
+        "confidence": 0.9980469,
+        "audio_seconds": 16.48,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-043-eb9f9651",
+      "duration": 18.96,
+      "reference": "Initially, she was diagnosed with coronary heart disease CHD at a local hospital and received standard medical therapy for CHD including aspirin, atorvastatin, ACE inhibitor and vasodilators. However, subsequent coronary angiography showed no significant stenosis of the coronary arteries.",
+      "hypothesis": "Initially, she was diagnosed with coronary heart disease, CHD, at a local hospital and received standard medical therapy for CHD including aspirin, etiravastatin, ACE inhibitor, and vasodilators. However, subsequent coronary angiography showed no significant stenosis of the coronary arteries.",
+      "latency_s": 0.8606425439975283,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "coronary heart disease",
+        "CHD",
+        "aspirin",
+        "atorvastatin",
+        "ACE inhibitor",
+        "vasodilators",
+        "coronary angiography",
+        "stenosis of the coronary arteries"
+      ],
+      "extra": {
+        "request_s": 0.8601130720016954,
+        "confidence": 0.9970703,
+        "audio_seconds": 18.96,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-044-4a5cbe6d",
+      "duration": 20.886,
+      "reference": "Fluvoxamine is an antidepressant, prescribed for psychiatric disorders such as obsessive-compulsive disorder, social phobia and depression. Fluvoxamine inhibits the uptake of serotonin a neurotransmitter by nerve cells. When should Fluvoxamine not to be taken",
+      "hypothesis": "Fluoxamine is an antidepressant prescribed for psychiatric disorders such as obsessive compulsive disorder, social phobia, and depression. Fluoxamine inhibits the uptake of serotonin, a neurotransmitter, by nerve cells. When should fluvoxamine not be taken?",
+      "latency_s": 0.5050666210008785,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Fluvoxamine",
+        "antidepressant",
+        "psychiatric disorders",
+        "obsessive-compulsive disorder",
+        "social phobia",
+        "depression",
+        "Fluvoxamine",
+        "serotonin",
+        "neurotransmitter",
+        "nerve cells",
+        "Fluvoxamine"
+      ],
+      "extra": {
+        "request_s": 0.5046406989968091,
+        "confidence": 0.9983724,
+        "audio_seconds": 20.886375,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-045-9d519385",
+      "duration": 20.32,
+      "reference": "Amoxycillin 250mg Tablet is a penicillin-type of antibiotic used to treat a variety of bacterial infections. It is effective in infections of the throat, ear, nasal sinuses, respiratory tract e.g., pneumonia, urinary tract, skin and soft tissue, and typhoid fever.",
+      "hypothesis": "Amoxicillin two hundred and fifty mg tablet is a penicillin type of antibiotic used to treat a variety of bacterial infections. It is effective in infections of the throat, ear, nasal sinuses, respiratory tract, for example pneumonia, urinary tract, skin and soft tissue, and typhoid fever.",
+      "latency_s": 0.9341547100011667,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Amoxycillin 250mg Tablet",
+        "penicillin",
+        "antibiotic",
+        "bacterial infections",
+        "infections of the throat",
+        "ear",
+        "nasal sinuses",
+        "respiratory tract",
+        "pneumonia",
+        "urinary tract",
+        "skin and soft tissue",
+        "typhoid fever"
+      ],
+      "extra": {
+        "request_s": 0.9336173999981838,
+        "confidence": 0.9980469,
+        "audio_seconds": 20.32,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-046-d8ec64a0",
+      "duration": 16.4,
+      "reference": "Singulair 10mg Tablet is a prescription medicine used for asthma prevention and for the treatment of allergy symptoms such as sneezing and runny nose. It reduces inflammation in the airways and make breathing easier.",
+      "hypothesis": "Singulair ten mg tablet is a prescription medicine used for asthma prevention and for the treatment of allergy symptoms such as sneezing and runny nose. It reduces inflammation in the airways and makes breathing easier.",
+      "latency_s": 0.9042217179994623,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Singulair",
+        "10mg",
+        "Tablet",
+        "asthma",
+        "allergy",
+        "sneezing",
+        "runny nose",
+        "inflammation",
+        "airways",
+        "breathing"
+      ],
+      "extra": {
+        "request_s": 0.9040505550001399,
+        "confidence": 0.99902344,
+        "audio_seconds": 16.4,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-047-c275c9ec",
+      "duration": 12.8,
+      "reference": "Oflokem 400mg Tablet is an antibiotic, used in the treatment of bacterial infections. It is also used in treating infections of the urinary tract, nose, throat, skin and soft tissues and lungs pneumonia.",
+      "hypothesis": "Oflochem four hundred mg tablet is an antibiotic used in the treatment of bacterial infections. It is also used in treating infections of the urinary tract, nose, throat, skin and soft tissues and lungs pneumonia.",
+      "latency_s": 0.29051478700057487,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Oflokem 400mg Tablet",
+        "antibiotic",
+        "bacterial infections",
+        "infections of the urinary tract",
+        "pneumonia"
+      ],
+      "extra": {
+        "request_s": 0.29019846500159474,
+        "confidence": 0.9980469,
+        "audio_seconds": 12.8,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-048-b95f2bcf",
+      "duration": 25.031,
+      "reference": "The patient has a known history of gestronol allergy presenting with rash and respiratory distress, gallamine allergy with muscle weakness, steroid-induced hyperglycemia, and sulphaurea allergy causing gastrointestinal symptoms. Additionally, a drug allergy since 2015 has been reported with unpredictable reactions.",
+      "hypothesis": "The patient has a known history of Gestronol allergy presenting with rash and respiratory distress, galamine allergy with muscle weakness, steroid induced hyperglycemia, and sulfaurea allergy causing gastrointestinal symptoms. Additionally, a drug allergy since 2015 has been reported with unpredictable reactions.",
+      "latency_s": 0.5979988020008022,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "gestronol",
+        "rash",
+        "respiratory distress",
+        "gallamine",
+        "muscle weakness",
+        "steroid",
+        "hyperglycemia",
+        "sulphaurea",
+        "gastrointestinal symptoms",
+        "drug allergy"
+      ],
+      "extra": {
+        "request_s": 0.5974274839973077,
+        "confidence": 0.99902344,
+        "audio_seconds": 25.031124,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-049-0b5dd167",
+      "duration": 13.12,
+      "reference": "Kefodime 50mg Tablet is an antibiotic medicine used to treat bacterial infections in your body. It is effective in infections of the lungs eg. pneumonia, urinary tract, ear, nasal sinus, throat, and skin.",
+      "hypothesis": "K4Dyme fifty mg tablet is an antibiotic medicine used to treat bacterial infections in your body. It is effective in infections of the lungs. Example, pneumonia, urinary tract, ear, nasal sinus, throat, and skin.",
+      "latency_s": 0.5329025889986951,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Kefodime 50mg Tablet",
+        "antibiotic",
+        "bacterial infections",
+        "pneumonia",
+        "urinary tract",
+        "ear",
+        "nasal sinus",
+        "throat",
+        "skin",
+        "lungs"
+      ],
+      "extra": {
+        "request_s": 0.53248301700296,
+        "confidence": 0.9951172,
+        "audio_seconds": 13.12,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-050-d05eb1a8",
+      "duration": 14.791,
+      "reference": "Tetanus Vaccine Adsorbed 0.5ml is a medicine used to prevent tetanus also known as lockjaw. During childhood, five doses are recommended, with a sixth given during adolescence. Additional doses every 10 years are recommended.",
+      "hypothesis": "Tetanus vaccine absorbed point five ml is a medicine used to prevent tetanus also known as logjar. During childhood five doses are recommended with a sixth dose given during adolescence. Additional doses every ten years are recommended",
+      "latency_s": 0.5683845579987974,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Tetanus Vaccine Adsorbed",
+        "0.5ml",
+        "tetanus",
+        "lockjaw",
+        "five doses",
+        "sixth",
+        "Additional doses every 10 years"
+      ],
+      "extra": {
+        "request_s": 0.5674586970017117,
+        "confidence": 0.9970703,
+        "audio_seconds": 14.791125,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-051-36f3ddc7",
+      "duration": 11.52,
+      "reference": "Foloup 200 Tablet is an antibiotic medicine used to treat bacterial infections in your body. It is effective in infections of the lungs eg. pneumonia, urinary tract, ear, nasal sinus, throat, and skin.",
+      "hypothesis": "Four loop two hundred tablet is an antibiotic medicine used to treat bacterial infections in your body. It is effective in infections of the lungs, for example pneumonia, urinary tract, ear, nasal sinus, throat, and skin",
+      "latency_s": 0.6146680330020899,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Foloup 200 Tablet",
+        "antibiotic",
+        "bacterial infections",
+        "pneumonia",
+        "urinary tract",
+        "ear",
+        "nasal sinus",
+        "throat",
+        "skin",
+        "lungs"
+      ],
+      "extra": {
+        "request_s": 0.6138567739981227,
+        "confidence": 0.9951172,
+        "audio_seconds": 11.52,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-052-3f31ef07",
+      "duration": 14.0,
+      "reference": "Ceff 250mg Capsule is an antibiotic medicine used to treat bacterial infections in your body. It is effective in infections of the lungs, ears, throat, urinary tract, skin, soft tissues, bones, and joints.",
+      "hypothesis": "Cef two fifty mg capsule is an antibiotic medicine used to treat bacterial infections in your body. It is effective in infection of the lungs, ears, throat, urinary tract, skin, soft tissues, bones, and joints.",
+      "latency_s": 0.5675775769996108,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Ceff 250mg Capsule",
+        "antibiotic",
+        "bacterial infections",
+        "infections of the lungs",
+        "ears",
+        "throat",
+        "urinary tract",
+        "skin",
+        "soft tissues",
+        "bones",
+        "joints"
+      ],
+      "extra": {
+        "request_s": 0.5672262000007322,
+        "confidence": 0.99902344,
+        "audio_seconds": 14.0,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-053-a26c3802",
+      "duration": 22.756,
+      "reference": "Nor Z 400mg/600mg Tablet is a combination of two antibiotics that effectively treats diarrhea and dysentery. It kills the microorganisms to treat the infection. Nor Z 400mg/600mg Tablet is a prescription medicine that can be taken with or without food.",
+      "hypothesis": "Nor zed four hundred milligram or six hundred milligram tablet is a combination of two antibiotics that effectively treats diarrhea and dysentery. It kills the microorganisms to treat the infection. Norzet four hundred milligram or six hundred milligram tablet is a prescription medicine that can be taken with or without food.",
+      "latency_s": 0.5026417999979458,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Nor Z 400mg/600mg Tablet",
+        "antibiotics",
+        "diarrhea",
+        "dysentery",
+        "microorganisms",
+        "infection",
+        "prescription medicine"
+      ],
+      "extra": {
+        "request_s": 0.5020974270009901,
+        "confidence": 0.99902344,
+        "audio_seconds": 22.755562,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-054-dde60e68",
+      "duration": 12.16,
+      "reference": "Azipar 500mg Tablet is an antibiotic used to treat various types of bacterial infections of the respiratory tract, ear, nose, throat, lungs, skin, and eye in adults and children.",
+      "hypothesis": "Azipar five hundred milligram tablet is an antibiotic used to treat various types of bacterial infections of the respiratory tract, ear, nose, throat, lungs, skin, and eye in adults and children.",
+      "latency_s": 0.7346551199989335,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Azipar 500mg Tablet",
+        "antibiotic",
+        "bacterial infections",
+        "respiratory tract",
+        "ear",
+        "nose",
+        "throat",
+        "lungs",
+        "skin",
+        "eye"
+      ],
+      "extra": {
+        "request_s": 0.7341108600012376,
+        "confidence": 0.99902344,
+        "audio_seconds": 12.16,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-055-05e18343",
+      "duration": 10.496,
+      "reference": "not having adequate rest. Okay okay. So that continues for better part of the day. Hmm, hmm, hmm. Then",
+      "hypothesis": "Not having adequate rest. Okay. Okay. So that continues, for better part of the day. Mhmm. Then,",
+      "latency_s": 0.35936950800169143,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "adequate rest"
+      ],
+      "extra": {
+        "request_s": 0.35897542699967744,
+        "confidence": 0.97753906,
+        "audio_seconds": 10.496,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-056-a8861396",
+      "duration": 16.742,
+      "reference": "Cefurica 250mg Tablet is an antibiotic medicine used to treat bacterial infections in your body. It is effective in infections of the lungs e.g. pneumonia, ear, throat, nasal sinus, urinary tract, skin, soft tissues, bones, and joints.",
+      "hypothesis": "Zafarica two fifty mg tablet is an antibiotic medicine used to used to treat bacterial infection in our body. It is effective in infections of lungs. Example, pneumonia, ear, throat, nasal sinus, urinary tract, skin, soft tissues, bone, and joint.",
+      "latency_s": 0.3848783450011979,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Cefurica 250mg Tablet",
+        "antibiotic",
+        "bacterial infections",
+        "pneumonia",
+        "ear",
+        "throat",
+        "nasal sinus",
+        "urinary tract",
+        "skin",
+        "soft tissues",
+        "bones",
+        "joints"
+      ],
+      "extra": {
+        "request_s": 0.3847221920004813,
+        "confidence": 0.99316406,
+        "audio_seconds": 16.741625,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-057-18f0ef33",
+      "duration": 16.48,
+      "reference": "Ceftra 500mg Tablet is an antibiotic medicine used to treat bacterial infections in your body. It is effective in infections of the lungs e.g. pneumonia, ear, throat, nasal sinus, urinary tract, skin, soft tissues, bones, and joints.",
+      "hypothesis": "Ceftri five hundred mg tablet is an antibiotic medicine used to treat bacterial infections in your body. It is effective in infections of the lungs. For example pneumonia, ear, throat, nasal sinus, urinary tract, skin, soft tissues, bones, and joints.",
+      "latency_s": 0.5286386430016137,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Ceftra 500mg Tablet",
+        "antibiotic",
+        "bacterial infections",
+        "pneumonia",
+        "ear",
+        "throat",
+        "nasal sinus",
+        "urinary tract",
+        "skin",
+        "soft tissues",
+        "bones",
+        "joints"
+      ],
+      "extra": {
+        "request_s": 0.5280075789996772,
+        "confidence": 0.99121094,
+        "audio_seconds": 16.48,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_sentence-058-bc9488d7",
+      "duration": 13.003,
+      "reference": "L Kast 5mg/10mg Tablet is a combination medicine used in the treatment of allergic symptoms such as runny nose, stuffy nose, sneezing, itching, swelling, watery eyes and congestion or stuffiness.",
+      "hypothesis": "L cast five mg or ten mg tablet is a combination medicine used in the treatment of allergic symptoms such as runny nose, stuffy nose, sneezing, itching, swelling, watery eyes and condition or stuffiness.",
+      "latency_s": 0.6735696689975157,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "L Kast 5mg/10mg Tablet",
+        "allergic symptoms",
+        "runny nose",
+        "stuffy nose",
+        "sneezing",
+        "itching",
+        "swelling",
+        "watery eyes",
+        "congestion",
+        "stuffiness"
+      ],
+      "extra": {
+        "request_s": 0.6733048560017778,
+        "confidence": 0.9970703,
+        "audio_seconds": 13.003187,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-059-22cc5a0b",
+      "duration": 28.319,
+      "reference": "Suffering from allergy, depression, fever, headache. Take Dolo 650, Allegra. He is also suffering from cancer, has COVID for a couple of days. Take vomistop, take eno, take. Avoid eating outside food, avoid eating oily food. Sleep for at least 6 to 8 hours.",
+      "hypothesis": "Suffering from allergy, depression, fever, headache. Take Dolo six fifty Allegra. He is also suffering from cancer, has COVID for a couple of days. Take vomit stock. Take eno. Take avoid eating outside food. Avoid eating oily food. Sleep for at least six to eight hours.",
+      "latency_s": 0.6104981319986109,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "allergy",
+        "depression",
+        "fever",
+        "headache",
+        "Dolo 650",
+        "Allegra",
+        "cancer",
+        "COVID",
+        "vomistop",
+        "eno",
+        "Avoid eating outside food",
+        "avoid eating oily food",
+        "Sleep for at least 6 to 8 hours"
+      ],
+      "extra": {
+        "request_s": 0.610095429001376,
+        "confidence": 0.9980469,
+        "audio_seconds": 28.319,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-060-03ac3d69",
+      "duration": 17.3,
+      "reference": "and then there was also this problem of headaches, and we did eye checkups and there is no problem. So, and there is a problem of wheezing and sneezing, so we're giving him sinus antibiotics, uh, and also cetrizine",
+      "hypothesis": "And then there was also this problem of headaches, and we did eye checkups, and there is no problem. So and there is a problem of wheezing and sneezing. So we're giving him sinus antibiotics and also citrusen.",
+      "latency_s": 0.552911414000846,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "headaches",
+        "eye checkups",
+        "wheezing",
+        "sneezing",
+        "sinus antibiotics",
+        "cetrizine"
+      ],
+      "extra": {
+        "request_s": 0.5525820150032814,
+        "confidence": 0.9941406,
+        "audio_seconds": 17.3,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-061-5c68e402",
+      "duration": 25.1,
+      "reference": "okay. Patient has reported fever. He has reported stomach pain since 3 days, and patient has a family history of hypertension wherein his mother has hypertension and also his father is suffering from diabetes mellitus type 2. I advise patient to take Dolo 650 tablet 3 times a day for fever. I want to him to take.",
+      "hypothesis": "Okay. Patient has reported fever. He has reported stomach pain since three days, and patient has a family history of hypertension wherein his mother has hypertension, and also his father is suffering from diabetes mellitus type two. I advise patient to take a Dolo six fifty tablet three times a day. For fever, I want to him to take",
+      "latency_s": 0.5171353139994608,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "fever",
+        "stomach pain",
+        "hypertension",
+        "hypertension",
+        "diabetes mellitus type 2",
+        "Dolo 650",
+        "tablet",
+        "3 times a day",
+        "family history"
+      ],
+      "extra": {
+        "request_s": 0.5167058820006787,
+        "confidence": 0.9970703,
+        "audio_seconds": 25.1,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-062-72ee3a7e",
+      "duration": 22.6,
+      "reference": "So I recommend him to take Dolo whenever he has a fever, only when he gets fever. Also Allegra 120 mg, once every day after food, preferably in the night. Also because he's complaining of sore throat, so he should do gargle.",
+      "hypothesis": "So I recommend him to take Dolo whenever he has a fever, only when he gets fever. Also, Allegra, one twenty mg, once every day after food, preferably in the night. Also, because he's complaining of sore throat, so he should do gargle.",
+      "latency_s": 0.9958336089985096,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Dolo",
+        "fever",
+        "Allegra 120 mg",
+        "sore throat",
+        "gargle"
+      ],
+      "extra": {
+        "request_s": 0.9950147179988562,
+        "confidence": 0.9970703,
+        "audio_seconds": 22.6,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-063-9a31fc40",
+      "duration": 25.0,
+      "reference": "Taken for a period of 4 weeks after which he's supposed to visit us, in case he becomes delayed, the treatment is to be continued. Other medications include B, C, and D. Non-medical aspects which is important is nutritional precautions which have been conveyed, lifestyle precautions which have been conveyed and given to him as an addendum. And at the same time, if this.",
+      "hypothesis": "Taken for a period of of four weeks after which she's supposed to visit us. In case he becomes delayed, the treatment is to be continued. Other medications include b, c, and d. Nonmedical aspects which is important is nutritional precautions which have been conveyed, lifestyle precautions which have been conveyed, and given to him as a addendum. And at the same time, if this",
+      "latency_s": 0.6173582029987301,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "4 weeks",
+        "treatment",
+        "medications",
+        "B",
+        "C",
+        "D",
+        "nutritional precautions",
+        "lifestyle precautions"
+      ],
+      "extra": {
+        "request_s": 0.6162165150017245,
+        "confidence": 0.99609375,
+        "audio_seconds": 25.0,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-064-b3291e23",
+      "duration": 19.4,
+      "reference": "So, Azithromycin should be good once every day. For his eyes, because they were dilating a lot, why don't you have pataday, Pataday eye drops three times a day.",
+      "hypothesis": "So azithromycin should be good once every day. For his eyes, because they were dilating a lot, why don't you have a day? A pat a day eye drops three times a day.",
+      "latency_s": 0.6018650999976671,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Azithromycin",
+        "dilating",
+        "pataday",
+        "Pataday eye drops",
+        "three times a day"
+      ],
+      "extra": {
+        "request_s": 0.6015316539997002,
+        "confidence": 0.99609375,
+        "audio_seconds": 19.4,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-065-eae49268",
+      "duration": 19.32,
+      "reference": "Follow-up appointment should be taken three days later. Medicines to be taken are Dolo 500, three times a day for five days. Pantz three times a day before for three days,Telma 40, three times a day for five days.",
+      "hypothesis": "Follow-up appointment should be taken three days later. Medicines to be taken are Dolo five hundred, three times a day for five days. Pantizi, three times a day before food for three days. Telma, forty, three times a day for five days.",
+      "latency_s": 0.5033816289978859,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Follow-up appointment",
+        "three days later",
+        "Dolo 500",
+        "three times a day",
+        "five days",
+        "Pantz",
+        "three times a day",
+        "three days",
+        "Telma 40",
+        "three times a day",
+        "five days"
+      ],
+      "extra": {
+        "request_s": 0.5028895969990117,
+        "confidence": 0.9983724,
+        "audio_seconds": 19.32,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-066-80fc40d9",
+      "duration": 21.6,
+      "reference": "pollution ki vajah se koi bhi issues hua nahi hai. okay, ek kaam karte hain like every city is different, let's not take chances. let's do one pollen anti allergy test . let's let's do it and then be confident about it . sure. also i think i would like to do a physical examination to see if there is wheezing and all. so, okay, let's say as a doctor if i'm performing some tests",
+      "hypothesis": "Okay. Like, every city is different. Let's not take chances. Let's do one pollen anti allergy test. Let's let's do it and then be confident about it. Sure. Also, I think I would like to do a physical examination to see if there is wheezing or not. So okay. Let's say as a doctor, I'm performing some tests.",
+      "latency_s": 0.667554409999866,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "pollen anti allergy test",
+        "wheezing",
+        "physical examination"
+      ],
+      "extra": {
+        "request_s": 0.6671866770011547,
+        "confidence": 0.99609375,
+        "audio_seconds": 21.6,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-067-770cae4d",
+      "duration": 14.5,
+      "reference": "So it seems like the patient is seems really sad and is not able to wake up in the morning and feels energy less, and we did a blood test, so it's thyroid, so we're administering him thyroxine.",
+      "hypothesis": "So it seems like the patient is seems really sad and is not able to wake up in the morning and feels energy less. And we did a blood test with thyroid, so we're administering him thyroxine.",
+      "latency_s": 0.42825779499980854,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "sad",
+        "not able to wake up",
+        "energy less",
+        "blood test",
+        "thyroid",
+        "thyroxine"
+      ],
+      "extra": {
+        "request_s": 0.4280451609993179,
+        "confidence": 0.9921875,
+        "audio_seconds": 14.5,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-068-9d2ed77f",
+      "duration": 10.2,
+      "reference": "3 times in a day. Allegra 120 mg for your infection and allergies, once in a day.",
+      "hypothesis": "Three times in a day. Allegra one twenty mg for your infection and allergies, once in a day.",
+      "latency_s": 0.4003668790028314,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "3 times in a day",
+        "Allegra",
+        "120 mg",
+        "infection",
+        "allergies",
+        "once in a day"
+      ],
+      "extra": {
+        "request_s": 0.3999032169995189,
+        "confidence": 0.99316406,
+        "audio_seconds": 10.2,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-069-4156749f",
+      "duration": 16.5,
+      "reference": "In the morning and evening with warm water. Another suggestion is to get yourself tested for complete blood count. Oh yeah, I forgot, continue your thyroxine, Thyronorm tablet.",
+      "hypothesis": "In the morning and evening with warm water. Another suggestion is to get yourself tested for complete blood count. Oh, yeah. I forgot. Continue your thyroxine thyronone tablet.",
+      "latency_s": 0.5955928549992677,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "warm water",
+        "complete blood count",
+        "thyroxine",
+        "Thyronorm",
+        "tablet"
+      ],
+      "extra": {
+        "request_s": 0.5951058030004788,
+        "confidence": 0.9995117,
+        "audio_seconds": 16.5,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-070-5c805b57",
+      "duration": 12.3,
+      "reference": "Take metformin, take A to Z multivitamin capsules. What else? Take thyroxine 25 mcg tablet thrice a day.",
+      "hypothesis": "Take metformin. Take a to z multivitamin capsules. What else? Take thyroxine twenty five mcg tablet thrice a day.",
+      "latency_s": 0.39587505900271935,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "metformin",
+        "A to Z multivitamin capsules",
+        "thyroxine 25 mcg tablet",
+        "thrice a day"
+      ],
+      "extra": {
+        "request_s": 0.3950483510016056,
+        "confidence": 0.98291016,
+        "audio_seconds": 12.3,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-071-ddaba85f",
+      "duration": 10.22,
+      "reference": "Her lab results say vitamin B12 is 300 mg per mL and HbA1C is 6. she has symptoms of fever, pain in throat.",
+      "hypothesis": "Her lab results say vitamin b twelve is three hundred pg per ml and h b a one c is six. She has symptoms of fever, pain in throat,",
+      "latency_s": 0.40530637499978184,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "vitamin B12",
+        "300 mg per mL",
+        "HbA1C",
+        "6",
+        "fever",
+        "pain in throat"
+      ],
+      "extra": {
+        "request_s": 0.40421584800060373,
+        "confidence": 0.98291016,
+        "audio_seconds": 10.22,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-072-37af4e8c",
+      "duration": 12.0,
+      "reference": "You know, 3 days, 3 times a day, and, volini tube, volini sort of cream for his head pain.",
+      "hypothesis": "You know, three days three times a day, and Vollini tube, Vollini sort of cream for his head pain.",
+      "latency_s": 0.4165399539997452,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "3 days",
+        "3 times a day",
+        "volini",
+        "volini",
+        "cream",
+        "head pain"
+      ],
+      "extra": {
+        "request_s": 0.4160307739985001,
+        "confidence": 0.98413086,
+        "audio_seconds": 12.0,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-073-8f361f79",
+      "duration": 15.6,
+      "reference": "OK. And Tablet ultracet SOS only if you're feeling very severe headache. Samajh gaya . You can take tablet Pantop. OK. In the morning, before food.",
+      "hypothesis": "Okay. And tablet, Ultracet, SOS, only if you're feeling very severe headache. You can take tablet, Pantop Okay. In the morning before food.",
+      "latency_s": 0.2874656230014807,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Tablet ultracet",
+        "severe headache",
+        "tablet Pantop",
+        "before food"
+      ],
+      "extra": {
+        "request_s": 0.2868699899991043,
+        "confidence": 0.9863281,
+        "audio_seconds": 15.6,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-074-51499fb5",
+      "duration": 21.9,
+      "reference": "Hifenac P tablet once a day after lunch for 7 days, and the patient should come to me after 1 week to show again. And there is no diagnosis as such, but I'm suspecting that there might be a dengue since it's a dengue season.",
+      "hypothesis": "HyphenAct tablet once a day after lunch for seven days, and the patient should come to me after one week to show again. And there is no diagnosis as such, but I'm suspecting that there might be dengue since it's a dengue season.",
+      "latency_s": 0.580893999998807,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Hifenac P",
+        "tablet",
+        "once a day",
+        "after lunch",
+        "7 days",
+        "dengue"
+      ],
+      "extra": {
+        "request_s": 0.5804552879999392,
+        "confidence": 0.99902344,
+        "audio_seconds": 21.9,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-075-215de346",
+      "duration": 12.6,
+      "reference": "tablet before breakfast and thyronorm 50 mcg tablet before breakfast and patient should avoid exercise and eating oily food. Patient should come to me after one week.",
+      "hypothesis": "Tablet, before breakfast and Thironom fifty mcg tablet before breakfast. And patient should avoid exercise and eating oily food. Patient should come to me after, one week.",
+      "latency_s": 0.5898194120018161,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "tablet",
+        "thyronorm 50 mcg tablet",
+        "before breakfast",
+        "avoid exercise",
+        "eating oily food",
+        "come to me after one week"
+      ],
+      "extra": {
+        "request_s": 0.5891757219978899,
+        "confidence": 0.9951172,
+        "audio_seconds": 12.599937,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-076-42b4b0be",
+      "duration": 20.9,
+      "reference": "Hello. The patient has fever, headache, body ache all over the body, and there's also so much happening. I recommend him to do antigen test. I'm suspecting dengue, and the patient should take dolo 650, the patient should take Pantop DSR 40.",
+      "hypothesis": "Hello. The patient has fever, headache, body ache all over the body, and there's also so much happening. I recommend him to do antigen test. I'm suspecting dengue, and the patient should take Dolo six fifty. The patient should take pantop DSR forty.",
+      "latency_s": 0.6047222899978806,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "fever",
+        "headache",
+        "body ache",
+        "antigen test",
+        "dengue",
+        "dolo 650",
+        "Pantop DSR 40"
+      ],
+      "extra": {
+        "request_s": 0.60362450699904,
+        "confidence": 0.9980469,
+        "audio_seconds": 20.9,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-077-67eaef0c",
+      "duration": 12.0,
+      "reference": "OK. Theek hai, I'll just prescribe these medicines. Take it for 5 days and then come back. Tablet grenil, twice a day after food .",
+      "hypothesis": "Okay. Take care. I'll just prescribe these medicines. I'll take it for five days and then come back. Got it. Tablet, granil, twice a day after food.",
+      "latency_s": 0.2948114639984851,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "medicines",
+        "Tablet grenil",
+        "twice a day after food"
+      ],
+      "extra": {
+        "request_s": 0.2946266580001975,
+        "confidence": 0.9892578,
+        "audio_seconds": 12.0,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-078-d035d0d3",
+      "duration": 21.0,
+      "reference": "Patient name is Mr. Rajesh Kumar. His age is 45 years. gender male, prescription is dated 7 September 2024. So, diagnosis is hypothyroidism and hypertension. Prescriptions are thyroxine sodium, thyronorm 50 mcg.",
+      "hypothesis": "Patient name is mister Rajesh Kumar. His age is 45 years. Gender, male. Prescription is dated 09/07/2024. So diagnosis is hypothyroidism and hypertension. Prescriptions are thyroxine sodium, Thyronorm fifty mcg,",
+      "latency_s": 0.5744313699979102,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "hypothyroidism",
+        "hypertension",
+        "thyroxine sodium",
+        "thyronorm 50 mcg"
+      ],
+      "extra": {
+        "request_s": 0.573932766001235,
+        "confidence": 0.9980469,
+        "audio_seconds": 21.0,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-079-2d0034f6",
+      "duration": 11.6,
+      "reference": "Make sure that you have one every day. For your back, put some Volitra lotion slash gel on the lower back before you go to bed.",
+      "hypothesis": "Make sure that you have one every day. For your back, put some Voletra lotion slash gel on the lower back before you go to bed.",
+      "latency_s": 0.40199248700082535,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Volitra",
+        "lotion",
+        "gel",
+        "back",
+        "lower back"
+      ],
+      "extra": {
+        "request_s": 0.4016776200005552,
+        "confidence": 0.99902344,
+        "audio_seconds": 11.6,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-080-e9e6969a",
+      "duration": 13.888,
+      "reference": "so that's okay. your BP is also more or less normal it's 138 by 88, heart rate is 88 BPM, SPO2 is 98%, weight is 78 kgs.",
+      "hypothesis": "So that's okay. BP is also more or less normal. It's one thirty eight by 88. Heart rate is 88. ABM, SPO two is 98 percentage. Weight is seventy eight kgs.",
+      "latency_s": 0.619863379997696,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "BP",
+        "138 by 88",
+        "heart rate",
+        "88 BPM",
+        "SPO2",
+        "98%",
+        "weight",
+        "78 kgs"
+      ],
+      "extra": {
+        "request_s": 0.6192713439995714,
+        "confidence": 0.99121094,
+        "audio_seconds": 13.888,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-081-0be75845",
+      "duration": 20.2,
+      "reference": "Let's prescribe you, Azithromycin also, Allegra 120 mg. Azithromycin you take once in a day.",
+      "hypothesis": "Let's prescribe you azithromycin, also Allegra one twenty mg. Azithromycin, you take once in a day.",
+      "latency_s": 0.6121277809979802,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Azithromycin",
+        "Allegra 120 mg",
+        "Azithromycin"
+      ],
+      "extra": {
+        "request_s": 0.6117189300020982,
+        "confidence": 0.9980469,
+        "audio_seconds": 20.2,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-082-8b9552bf",
+      "duration": 16.98,
+      "reference": "Hey, hello. Patient's name is Arya and he is 30 years old. Patient should take Dolo 650 three times a day for the next three days and he should take Crocin for the next one week, SOS.",
+      "hypothesis": "Hey. Hello. Patient's name is Aria, and he is 30 years old. Patient should take Dolo six fifty three times a day for next three days, and he should take Crucine for next one week, SOS.",
+      "latency_s": 0.40682638399812276,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Dolo 650",
+        "three times a day",
+        "next three days",
+        "Crocin",
+        "next one week",
+        "SOS"
+      ],
+      "extra": {
+        "request_s": 0.40656526400198345,
+        "confidence": 0.9980469,
+        "audio_seconds": 16.98,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-083-274df31f",
+      "duration": 25.0,
+      "reference": "Patient is a follow-up case of body pain. He has fever since 3 days. Patient is feeling fatigued, nausea, and has acidity. Patient vitals are normal, more or less. Pulse is 76 BPM, temperature is 100 degree celsius. SPO2 is 98 degree percentage, and the patient has a history of hypertension since 6 years, and he has thyroid since 2 years.",
+      "hypothesis": "Patient is a follow-up case of body pain. He has fever since three days. Patient is feeling fatigued, nausea, and has acidity. Patient vitals are normal, more or less. Pulse is 76 BPM. Temperature is 100 degree Celsius. SpO two is 98 degree percentage. And patient has a history of hypertension since six years, and he has thyroid since two years.",
+      "latency_s": 0.553676067997003,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "body pain",
+        "fever",
+        "fatigued",
+        "nausea",
+        "acidity",
+        "vitals",
+        "Pulse",
+        "76 BPM",
+        "temperature",
+        "100 degree celsius",
+        "SPO2",
+        "98 degree percentage",
+        "hypertension",
+        "thyroid"
+      ],
+      "extra": {
+        "request_s": 0.5527290490026644,
+        "confidence": 0.9970703,
+        "audio_seconds": 25.0,
+        "model_used": null
+      }
+    },
+    {
+      "id": "conversation-084-1e59165c",
+      "duration": 24.5,
+      "reference": "Patient has reported fever, back pain, leg pain, headache. All sorts of pains. I am diagnosing him with dengue. He should get complete health checkup and dengue anti G, antibody gen and antigen test done. Also, I recommend him to take dolo tablet for",
+      "hypothesis": "Patient has reported fever, back pain, leg pain, headache, all sorts of pains. I am diagnosing him with dengue. He should get complete health checkup and Dengu anti g antibody gen antigen test done. Also, I recommend him to take Dolu tablet for",
+      "latency_s": 0.9115655429995968,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "fever",
+        "back pain",
+        "leg pain",
+        "headache",
+        "pains",
+        "dengue",
+        "complete health checkup",
+        "dengue anti G",
+        "antibody gen",
+        "antigen test",
+        "dolo"
+      ],
+      "extra": {
+        "request_s": 0.9108062560007966,
+        "confidence": 0.99902344,
+        "audio_seconds": 24.5,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_entity-085-0649ff82",
+      "duration": 5.4,
+      "reference": "Wikoryl Af 2mg per 5ml per 5mg per 5ml",
+      "hypothesis": "Vicodin air two mg per five ml per five mg per five ml",
+      "latency_s": 0.42709098500199616,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Wikoryl Af 2mg per 5ml per 5mg per 5ml"
+      ],
+      "extra": {
+        "request_s": 0.4268695779974223,
+        "confidence": 0.99121094,
+        "audio_seconds": 5.4,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_entity-086-0d106375",
+      "duration": 6.66,
+      "reference": "Hhamclav Ds 400mg per 5ml per 57mg per 5ml",
+      "hypothesis": "M cloud t s four hundred mg per five ml per fifty seven mg per five ml.",
+      "latency_s": 0.340061766000872,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Hhamclav Ds 400mg per 5ml per 57mg per 5ml"
+      ],
+      "extra": {
+        "request_s": 0.33947437799724867,
+        "confidence": 0.984375,
+        "audio_seconds": 6.66,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_entity-087-6814049f",
+      "duration": 8.34,
+      "reference": "Sucrafil O Sugar Free 500mg by 5ml 10mg by 5ml Gel",
+      "hypothesis": "Sugrapelle o sugar free five hundred mg by five ml ten mg by five ml gel.",
+      "latency_s": 0.28474970100069186,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Sucrafil O Sugar Free 500mg by 5ml 10mg by 5ml Gel"
+      ],
+      "extra": {
+        "request_s": 0.2842316580026818,
+        "confidence": 0.9941406,
+        "audio_seconds": 8.34,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_entity-088-0628243a",
+      "duration": 8.1,
+      "reference": "Augmentin Dds 400mg per 5ml per 57mg per 5ml",
+      "hypothesis": "Augmentin DDS four hundred mg per five ml per fifty seven mg per five ml.",
+      "latency_s": 0.3425437419973605,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Augmentin Dds 400mg per 5ml per 57mg per 5ml"
+      ],
+      "extra": {
+        "request_s": 0.3419872500016936,
+        "confidence": 0.99316406,
+        "audio_seconds": 8.1,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_entity-089-f866b80d",
+      "duration": 4.26,
+      "reference": "Solvin Od 5mg by 120mg",
+      "hypothesis": "Solvent od five mg by one twenty mg",
+      "latency_s": 0.4265603489984642,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Solvin Od 5mg by 120mg"
+      ],
+      "extra": {
+        "request_s": 0.42606651800088,
+        "confidence": 0.9921875,
+        "audio_seconds": 4.26,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_entity-090-85e3e275",
+      "duration": 3.78,
+      "reference": "Pantosec D 10mg by 40mg Tablet",
+      "hypothesis": "Pantosec d ten by forty mg tablet.",
+      "latency_s": 0.2769937730008678,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Pantosec D 10mg by 40mg Tablet"
+      ],
+      "extra": {
+        "request_s": 0.2764419250015635,
+        "confidence": 0.96972656,
+        "audio_seconds": 3.78,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_entity-091-adb38554",
+      "duration": 3.36,
+      "reference": "Peptard D 30mg by 20mg",
+      "hypothesis": "Peptad d thirty mg by twenty mg",
+      "latency_s": 0.3770303090022935,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Peptard D 30mg by 20mg"
+      ],
+      "extra": {
+        "request_s": 0.37645338700167486,
+        "confidence": 0.9667969,
+        "audio_seconds": 3.36,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_entity-092-032e8749",
+      "duration": 4.26,
+      "reference": "Ab Phylline N 100mg by 600mg Tablet",
+      "hypothesis": "A b filing in hundred mg by six hundred mg tablet",
+      "latency_s": 0.5604906670014316,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Ab Phylline N 100mg by 600mg Tablet"
+      ],
+      "extra": {
+        "request_s": 0.559838460998435,
+        "confidence": 0.97802734,
+        "audio_seconds": 4.26,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_entity-093-e6fefd7c",
+      "duration": 3.78,
+      "reference": "Librax 5 Mg 2.5 Mg Tablet",
+      "hypothesis": "Librex five mg two point five mg tablet.",
+      "latency_s": 0.6617937839982915,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Librax 5 Mg 2.5 Mg Tablet"
+      ],
+      "extra": {
+        "request_s": 0.6616156269992644,
+        "confidence": 0.9909668,
+        "audio_seconds": 3.78,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_entity-094-4cd84fdc",
+      "duration": 3.78,
+      "reference": "Etos Mr 60mg by 4mg Tablet",
+      "hypothesis": "Itos mr sixty mg by four mg tablet",
+      "latency_s": 0.2741636569990078,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Etos Mr 60mg by 4mg Tablet"
+      ],
+      "extra": {
+        "request_s": 0.27401145299882046,
+        "confidence": 0.95947266,
+        "audio_seconds": 3.78,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_entity-095-ccd80cfc",
+      "duration": 3.9,
+      "reference": "Neurica Nt 75mg by 10mg Tablet",
+      "hypothesis": "Nureka n p seventy five by ten mg tablet",
+      "latency_s": 0.36158336700100335,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Neurica Nt 75mg by 10mg Tablet"
+      ],
+      "extra": {
+        "request_s": 0.36141320100068697,
+        "confidence": 0.9277344,
+        "audio_seconds": 3.9,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_entity-096-d69d0be8",
+      "duration": 4.14,
+      "reference": "Nebistar T 5mg bar 40mg Tablet",
+      "hypothesis": "Navistar t five mg bar forty mg tablet.",
+      "latency_s": 0.26939278800273314,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Nebistar T 5mg bar 40mg Tablet"
+      ],
+      "extra": {
+        "request_s": 0.2691679599993222,
+        "confidence": 0.9448242,
+        "audio_seconds": 4.14,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_entity-097-2c0a1e49",
+      "duration": 4.14,
+      "reference": "Triptamin PR 5mg per 20mg Tablet",
+      "hypothesis": "Tryptamine pr five mg per twenty mg tablet",
+      "latency_s": 0.3835178699991957,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Triptamin PR 5mg per 20mg Tablet"
+      ],
+      "extra": {
+        "request_s": 0.3829600700009905,
+        "confidence": 0.9790039,
+        "audio_seconds": 4.14,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_entity-098-9897819f",
+      "duration": 3.06,
+      "reference": "Vertin Od 48Mg",
+      "hypothesis": "Working o D 48 m g",
+      "latency_s": 0.27365773299970897,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Vertin Od 48Mg"
+      ],
+      "extra": {
+        "request_s": 0.27334289200007333,
+        "confidence": 0.99121094,
+        "audio_seconds": 3.06,
+        "model_used": null
+      }
+    },
+    {
+      "id": "narration_entity-099-26d30ca8",
+      "duration": 3.96,
+      "reference": "Montair Lc 2.5mg by 4mg Kid",
+      "hypothesis": "Monter l c two point five mg by four mg kit",
+      "latency_s": 0.42473797200000263,
+      "ttfb_s": null,
+      "cost_usd": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "attempts": 1,
+      "error": null,
+      "keywords": [
+        "Montair Lc 2.5mg by 4mg Kid"
+      ],
+      "extra": {
+        "request_s": 0.42429658199762343,
+        "confidence": 0.9560547,
+        "audio_seconds": 3.96,
+        "model_used": null
+      }
+    }
+  ]
+}

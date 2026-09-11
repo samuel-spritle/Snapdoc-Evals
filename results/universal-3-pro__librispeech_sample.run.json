@@ -27,16 +27,16 @@
     "python": "3.10.12",
     "cpu_count": 8
   },
-  "wall_s": 16.085032947999935,
-  "warmup_s": 1.0519997886149213e-06,
-  "started_at": "2026-08-27T18:18:03+00:00",
+  "wall_s": 17.329989478999778,
+  "warmup_s": 1.6549965948797762e-06,
+  "started_at": "2026-09-11T09:58:10+00:00",
   "records": [
     {
       "id": "6930-75918-0000",
       "duration": 3.505,
       "reference": "CONCORD RETURNED TO ITS PLACE AMIDST THE TENTS",
       "hypothesis": "Concord returned to its place amidst the tents.",
-      "latency_s": 5.316258492999623,
+      "latency_s": 3.9721612720022677,
       "ttfb_s": null,
       "cost_usd": null,
       "input_tokens": null,
@@ -45,11 +45,11 @@
       "error": null,
       "keywords": [],
       "extra": {
-        "request_s": 5.315463864999401,
-        "confidence": 0.9187944,
+        "request_s": 3.9708999840004253,
+        "confidence": 0.91963863,
         "audio_duration": 4,
         "language_code": "en_us",
-        "transcript_id": "edad72cc-6537-4c48-8bd7-df0bcb2d11d0"
+        "transcript_id": "1c6c804b-a0e4-4326-ac9e-4a8c1227a14e"
       }
     },
     {
@@ -57,7 +57,7 @@
       "duration": 14.225,
       "reference": "THE ENGLISH FORWARDED TO THE FRENCH BASKETS OF FLOWERS OF WHICH THEY HAD MADE A PLENTIFUL PROVISION TO GREET THE ARRIVAL OF THE YOUNG PRINCESS THE FRENCH IN RETURN INVITED THE ENGLISH TO A SUPPER WHICH WAS TO BE GIVEN THE NEXT DAY",
       "hypothesis": "The English forwarded to the French baskets of flowers, of which they had made a plentiful provision, to greet the arrival of the young princess. The French, in return, invited the English to a supper which was to be given the next day.",
-      "latency_s": 6.805773733999558,
+      "latency_s": 6.595957864999946,
       "ttfb_s": null,
       "cost_usd": null,
       "input_tokens": null,
@@ -66,11 +66,11 @@
       "error": null,
       "keywords": [],
       "extra": {
-        "request_s": 6.804988644999867,
-        "confidence": 0.9720534,
+        "request_s": 6.593817646997195,
+        "confidence": 0.9721204,
         "audio_duration": 15,
         "language_code": "en_us",
-        "transcript_id": "2a8c985e-4cdb-4df3-859c-f32c805c0cee"
+        "transcript_id": "ce99ea09-c927-4d28-813a-0bcd98fa9e7c"
       }
     },
     {
@@ -78,7 +78,7 @@
       "duration": 5.025,
       "reference": "CONGRATULATIONS WERE POURED IN UPON THE PRINCESS EVERYWHERE DURING HER JOURNEY",
       "hypothesis": "Congratulations were poured in upon the princess everywhere during her journey.",
-      "latency_s": 6.662914442000329,
+      "latency_s": 5.679556302999117,
       "ttfb_s": null,
       "cost_usd": null,
       "input_tokens": null,
@@ -87,11 +87,11 @@
       "error": null,
       "keywords": [],
       "extra": {
-        "request_s": 6.661484231000031,
-        "confidence": 0.94175816,
+        "request_s": 5.674325358002534,
+        "confidence": 0.9411911,
         "audio_duration": 6,
         "language_code": "en_us",
-        "transcript_id": "d6e5306e-6527-44f0-bc47-c7fa4de17811"
+        "transcript_id": "8a950236-7bd9-4d3c-a64b-3b770c09ba91"
       }
     },
     {
@@ -99,7 +99,7 @@
       "duration": 23.315,
       "reference": "FROM THE RESPECT PAID HER ON ALL SIDES SHE SEEMED LIKE A QUEEN AND FROM THE ADORATION WITH WHICH SHE WAS TREATED BY TWO OR THREE SHE APPEARED AN OBJECT OF WORSHIP THE QUEEN MOTHER GAVE THE FRENCH THE MOST AFFECTIONATE RECEPTION FRANCE WAS HER NATIVE COUNTRY AND SHE HAD SUFFERED TOO MUCH UNHAPPINESS IN ENGLAND FOR ENGLAND TO HAVE MADE HER FORGET FRANCE",
       "hypothesis": "From the respect paid her on all sides she seemed like a queen, and from the adoration with which she was treated by two or three she appeared an object of worship. The Queen Mother gave the French the most affectionate reception. France was her native country, and she had suffered too much unhappiness in England for England to have made her forget France.",
-      "latency_s": 6.602157178000198,
+      "latency_s": 6.370327806002024,
       "ttfb_s": null,
       "cost_usd": null,
       "input_tokens": null,
@@ -108,19 +108,19 @@
       "error": null,
       "keywords": [],
       "extra": {
-        "request_s": 6.600879652000003,
-        "confidence": 0.9752187,
+        "request_s": 6.361368645000766,
+        "confidence": 0.9734022,
         "audio_duration": 24,
         "language_code": "en_us",
-        "transcript_id": "e623a298-f607-4f4d-98dd-512e277751a5"
+        "transcript_id": "ccc76aeb-0d9c-451b-8d86-08c94cf4697c"
       }
     },
     {
       "id": "6930-75918-0004",
       "duration": 11.065,
       "reference": "SHE TAUGHT HER DAUGHTER THEN BY HER OWN AFFECTION FOR IT THAT LOVE FOR A COUNTRY WHERE THEY HAD BOTH BEEN HOSPITABLY RECEIVED AND WHERE A BRILLIANT FUTURE OPENED BEFORE THEM",
-      "hypothesis": "She taught her daughter then, by her own affection for it, that love for a country where they had both been hospitably received and where a brilliant future opened for them.",
-      "latency_s": 5.564121688999876,
+      "hypothesis": "She taught her daughter then, by her own affection for it, that love for a country where they had both been hospitably received and where a brilliant future opened for them",
+      "latency_s": 4.57614766199913,
       "ttfb_s": null,
       "cost_usd": null,
       "input_tokens": null,
@@ -129,11 +129,11 @@
       "error": null,
       "keywords": [],
       "extra": {
-        "request_s": 5.563653861999228,
-        "confidence": 0.967857,
+        "request_s": 4.5750295060024655,
+        "confidence": 0.98184603,
         "audio_duration": 12,
         "language_code": "en_us",
-        "transcript_id": "40513436-17fd-4ebb-b01c-e432cf815e88"
+        "transcript_id": "4a7b8293-7130-4bee-8c84-bcf030c35552"
       }
     },
     {
@@ -141,7 +141,7 @@
       "duration": 13.16,
       "reference": "THE COUNT HAD THROWN HIMSELF BACK ON HIS SEAT LEANING HIS SHOULDERS AGAINST THE PARTITION OF THE TENT AND REMAINED THUS HIS FACE BURIED IN HIS HANDS WITH HEAVING CHEST AND RESTLESS LIMBS",
       "hypothesis": "The Count had thrown himself back on his seat, leaning his shoulders against the partition of the tent, and remained thus, his face buried in his hands, with heaving chest and restless limbs.",
-      "latency_s": 5.605460619999576,
+      "latency_s": 4.853163321997272,
       "ttfb_s": null,
       "cost_usd": null,
       "input_tokens": null,
@@ -150,11 +150,11 @@
       "error": null,
       "keywords": [],
       "extra": {
-        "request_s": 5.60496678599975,
-        "confidence": 0.9841836,
+        "request_s": 4.852010971000709,
+        "confidence": 0.98255724,
         "audio_duration": 14,
         "language_code": "en_us",
-        "transcript_id": "e079477a-7543-48b0-a07f-621a54c09065"
+        "transcript_id": "28ddce68-9411-4d6a-860c-9cb517b4a958"
       }
     },
     {
@@ -162,7 +162,7 @@
       "duration": 5.85,
       "reference": "THIS HAS INDEED BEEN A HARASSING DAY CONTINUED THE YOUNG MAN HIS EYES FIXED UPON HIS FRIEND",
       "hypothesis": "This has indeed been a harassing day, continued the young man, his eyes fixed upon his friend.",
-      "latency_s": 4.461978070000441,
+      "latency_s": 3.7911483650023,
       "ttfb_s": null,
       "cost_usd": null,
       "input_tokens": null,
@@ -171,11 +171,11 @@
       "error": null,
       "keywords": [],
       "extra": {
-        "request_s": 4.4610221350003485,
-        "confidence": 0.9828876,
+        "request_s": 3.7870174029994814,
+        "confidence": 0.97871876,
         "audio_duration": 6,
         "language_code": "en_us",
-        "transcript_id": "2e1e0ac1-820e-47ab-b62a-06d89cc50b7b"
+        "transcript_id": "f1ae10a6-6c4f-4137-ae72-38a926abace4"
       }
     },
     {
@@ -183,7 +183,7 @@
       "duration": 3.315,
       "reference": "YOU WILL BE FRANK WITH ME I ALWAYS AM",
       "hypothesis": "You will be frank with me? I always am.",
-      "latency_s": 4.322440654999809,
+      "latency_s": 3.733929484998953,
       "ttfb_s": null,
       "cost_usd": null,
       "input_tokens": null,
@@ -192,11 +192,11 @@
       "error": null,
       "keywords": [],
       "extra": {
-        "request_s": 4.321896358000231,
-        "confidence": 0.97085917,
+        "request_s": 3.731884953998815,
+        "confidence": 0.9696763,
         "audio_duration": 4,
         "language_code": "en_us",
-        "transcript_id": "ac8d7128-9fdb-44c6-8e2a-6ab3f4f76115"
+        "transcript_id": "96f5bbe2-6ed5-4d04-8648-0fb630623914"
       }
     },
     {
@@ -204,7 +204,7 @@
       "duration": 4.785,
       "reference": "CAN YOU IMAGINE WHY BUCKINGHAM HAS BEEN SO VIOLENT I SUSPECT",
       "hypothesis": "Can you imagine why Buckingham has been so violent? I suspect",
-      "latency_s": 3.7556671640004424,
+      "latency_s": 3.9244032019996666,
       "ttfb_s": null,
       "cost_usd": null,
       "input_tokens": null,
@@ -213,11 +213,11 @@
       "error": null,
       "keywords": [],
       "extra": {
-        "request_s": 3.7552989109999544,
-        "confidence": 0.9708429,
+        "request_s": 3.921693663000042,
+        "confidence": 0.97093225,
         "audio_duration": 5,
         "language_code": "en_us",
-        "transcript_id": "f8ee3708-76c2-4ebb-be17-c282a9b33834"
+        "transcript_id": "aa06b5b2-36d7-4e7c-bb37-87c227bc3216"
       }
     },
     {
@@ -225,7 +225,7 @@
       "duration": 7.28,
       "reference": "IT IS YOU WHO ARE MISTAKEN RAOUL I HAVE READ HIS DISTRESS IN HIS EYES IN HIS EVERY GESTURE AND ACTION THE WHOLE DAY",
       "hypothesis": "It is you who are mistaken, Rao. I have read his distress in his eyes, in his every gesture and action the whole day.",
-      "latency_s": 4.017750940000042,
+      "latency_s": 7.16009682299773,
       "ttfb_s": null,
       "cost_usd": null,
       "input_tokens": null,
@@ -234,11 +234,11 @@
       "error": null,
       "keywords": [],
       "extra": {
-        "request_s": 4.017442958000174,
-        "confidence": 0.98354894,
+        "request_s": 7.159243149999384,
+        "confidence": 0.9811387,
         "audio_duration": 8,
         "language_code": "en_us",
-        "transcript_id": "a68420f4-e4e6-49fe-888e-205368863e16"
+        "transcript_id": "9d5fbefc-c2e8-4f94-b7e1-25e4ecfdb28c"
       }
     },
     {
@@ -246,7 +246,7 @@
       "duration": 3.035,
       "reference": "I CAN PERCEIVE LOVE CLEARLY ENOUGH",
       "hypothesis": "I can perceive love clearly enough.",
-      "latency_s": 3.7181794920006723,
+      "latency_s": 2.5141310910003085,
       "ttfb_s": null,
       "cost_usd": null,
       "input_tokens": null,
@@ -255,11 +255,11 @@
       "error": null,
       "keywords": [],
       "extra": {
-        "request_s": 3.7179199860001972,
-        "confidence": 0.8795829,
+        "request_s": 2.512577413002873,
+        "confidence": 0.8643899,
         "audio_duration": 4,
         "language_code": "en_us",
-        "transcript_id": "0badfbed-5cb3-4321-b522-b4ebb1da3ac4"
+        "transcript_id": "b11cb340-9dfa-4662-8b75-2c7f24584d0f"
       }
     },
     {
@@ -267,7 +267,7 @@
       "duration": 3.195,
       "reference": "I AM CONVINCED OF WHAT I SAY SAID THE COUNT",
       "hypothesis": "I am convinced of what I say, said the Count.",
-      "latency_s": 3.869971080999676,
+      "latency_s": 3.7014281020019553,
       "ttfb_s": null,
       "cost_usd": null,
       "input_tokens": null,
@@ -276,11 +276,11 @@
       "error": null,
       "keywords": [],
       "extra": {
-        "request_s": 3.869551417000366,
-        "confidence": 0.97578776,
+        "request_s": 3.6991263609997986,
+        "confidence": 0.9756765,
         "audio_duration": 4,
         "language_code": "en_us",
-        "transcript_id": "84ff9138-aa34-42cf-9072-2a96953b4e66"
+        "transcript_id": "01a56e5c-e9d2-434d-b034-84bd30e57a5e"
       }
     }
   ]
